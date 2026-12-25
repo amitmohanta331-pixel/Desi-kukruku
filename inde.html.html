@@ -1,0 +1,3314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Kukrukuk — Free-Range Live Desi Poultry Farm</title>
+  <meta name="description" content="Kukrukuk — 100% free-range live desi murga, murgi, kadaknath, fresh desi brown eggs (anda), and healthy desi chicks (chuze) directly from our village farm." />
+  <meta property="og:title" content="Kukrukuk — Free-Range Live Desi Poultry Farm" />
+  <meta property="og:description" content="Healthy, active free-range live desi birds, fresh daily brown eggs & vaccinated chicks directly from Kukrukuk." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2218%22%20fill%3D%22%23C2410C%22%2F%3E%3Cpath%20d%3D%22M17%2043c0-11%209-17%2017-11%204-8%2012-7%2012%201%204%204%201%2013-9%2016-10%203-20-1-20-6z%22%20fill%3D%22%23FFF9F0%22%2F%3E%3Cpath%20d%3D%22M35%2026c1-8%208-9%209-3%203-3%208%200%205%206z%22%20fill%3D%22%23F59E0B%22%2F%3E%3Cpolygon%20points%3D%2247%2C28%2056%2C31%2047%2C34%22%20fill%3D%22%23F59E0B%22%2F%3E%3Ccircle%20cx%3D%2242%22%20cy%3D%2228%22%20r%3D%222%22%20fill%3D%22%23291C12%22%2F%3E%3C%2Fsvg%3E" />
+
+  <style>
+    /* =====================================================================
+       DESIGN SYSTEM — WARM INDIAN VILLAGE FARM PALETTE (ZERO EXTERNAL URLs)
+    ====================================================================== */
+    :root {
+      --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Noto Sans Oriya', 'Nirmala UI', Helvetica, Arial, sans-serif;
+      --font-serif: Georgia, 'Times New Roman', 'Noto Sans Oriya', serif;
+
+      --bg: #FFF9F0;
+      --bg-warm: #F5EBDD;
+      --surface: #FFFFFF;
+      --surface-soft: #FFFCF7;
+
+      --border: #E8D9C5;
+      --border-strong: #D6BFA3;
+
+      --terracotta: #C2410C;
+      --terracotta-dark: #9A3412;
+      --terracotta-soft: #FFEDD5;
+
+      --amber: #B45309;
+      --gold: #F59E0B;
+      --gold-soft: #FEF3C7;
+
+      --forest: #15803D;
+      --forest-dark: #166534;
+      --forest-soft: #DCFCE7;
+
+      --espresso: #291C12;
+      --espresso-mid: #4E3929;
+      --muted: #6E5949;
+
+      --radius-sm: 12px;
+      --radius-md: 18px;
+      --radius-lg: 26px;
+
+      --shadow-sm: 0 2px 10px rgba(41, 28, 18, 0.05);
+      --shadow-md: 0 12px 28px -10px rgba(41, 28, 18, 0.14);
+      --shadow-lg: 0 20px 44px -14px rgba(194, 65, 12, 0.22);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--espresso);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      line-height: 1.5;
+      overflow-x: hidden;
+      padding-bottom: 84px;
+    }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+
+    img { display: block; max-width: 100%; }
+    button, input, select, textarea { font-family: inherit; font-size: 15px; color: inherit; }
+    button { cursor: pointer; border: none; background: none; touch-action: manipulation; }
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 14px;
+    }
+    @media (min-width: 640px) { .container { padding: 0 22px; } }
+
+    /* =====================================================================
+       1. STICKY HEADER & LIVE FARM STOCK TICKER
+    ====================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 249, 240, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1.5px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 0;
+    }
+
+    .brand-link { display: flex; align-items: center; gap: 9px; min-width: 0; }
+    .brand-emblem {
+      width: 40px; height: 40px;
+      border-radius: 12px;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 2px solid var(--terracotta);
+      box-shadow: 0 4px 10px rgba(194, 65, 12, 0.22);
+      background: var(--terracotta);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-emblem svg { width: 100%; height: 100%; display: block; }
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 18px; font-weight: 700;
+      color: var(--espresso); line-height: 1.08;
+      white-space: nowrap;
+    }
+    .brand-sub {
+      font-size: 10.5px; font-weight: 800;
+      color: var(--forest); letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    .header-right { display: flex; align-items: center; gap: 8px; }
+
+    .lang-switcher {
+      display: inline-flex;
+      background: var(--bg-warm);
+      border: 1px solid var(--border-strong);
+      padding: 2px; border-radius: 999px;
+      flex-shrink: 0;
+    }
+    .lang-btn {
+      font-size: 11px; font-weight: 800;
+      padding: 6px 9px; border-radius: 999px;
+      color: var(--espresso-mid);
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--terracotta); color: #fff;
+      box-shadow: 0 2px 6px rgba(194, 65, 12, 0.3);
+    }
+
+    .hdr-order-btn {
+      display: none;
+      align-items: center; gap: 6px;
+      min-height: 36px; padding: 0 14px;
+      border-radius: 999px;
+      background: var(--forest); color: #fff;
+      font-size: 12.5px; font-weight: 800;
+      box-shadow: 0 4px 12px rgba(21, 128, 61, 0.24);
+    }
+    .hdr-order-btn:hover { background: var(--forest-dark); }
+    @media (min-width: 640px) {
+      .hdr-order-btn { display: inline-flex; }
+      .lang-btn { font-size: 12px; padding: 6px 12px; }
+    }
+
+    /* LIVE STOCK URGENCY BAR */
+    .live-ticker-bar {
+      background: linear-gradient(90deg, #14532D 0%, #15803D 50%, #166534 100%);
+      color: #FEF9C3;
+      border-bottom: 1.5px solid #166534;
+      padding: 7px 0;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .live-ticker-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-align: center;
+      flex-wrap: wrap;
+    }
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: #FEF08A;
+      color: #14532D;
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 2px 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+    .pulse-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: #DC2626;
+      animation: pulseGlow 1.4s infinite ease-in-out;
+    }
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.45); opacity: 0.55; }
+    }
+
+    /* =====================================================================
+       2. HERO SECTION & INTERACTIVE ANIMATED CHICKEN SCENE
+    ====================================================================== */
+    .hero-section { padding: 16px 0 18px; }
+
+    .hero-card {
+      background: linear-gradient(135deg, #FFFCF7 0%, #FEF3C7 55%, #FFEDD5 100%);
+      border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 20px 16px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+    @media (min-width: 820px) {
+      .hero-card { padding: 34px; }
+      .hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 30px; }
+    }
+
+    .hero-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: var(--forest); color: #fff;
+      font-size: 11px; font-weight: 800;
+      letter-spacing: 0.04em; text-transform: uppercase;
+      padding: 5px 12px; border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .hero-headline {
+      font-family: var(--font-serif);
+      font-size: clamp(27px, 5.6vw, 43px);
+      font-weight: 700; color: var(--espresso);
+      line-height: 1.12; margin-bottom: 10px;
+    }
+
+    .hero-subtitle {
+      font-size: 15px; color: var(--espresso-mid);
+      margin-bottom: 14px; max-width: 540px;
+    }
+
+    .chip-row {
+      display: flex; flex-wrap: wrap; gap: 8px;
+      margin-bottom: 18px;
+    }
+    .meta-chip {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid var(--border-strong);
+      color: var(--espresso);
+      font-size: 12px; font-weight: 700;
+      padding: 5px 11px; border-radius: 999px;
+    }
+
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
+
+    .btn-wa {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 48px; padding: 0 20px; border-radius: 14px;
+      background: var(--forest); color: #fff;
+      font-size: 14.5px; font-weight: 800;
+      box-shadow: 0 8px 20px rgba(21, 128, 61, 0.28);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-wa:hover { background: var(--forest-dark); }
+    .btn-wa:active { transform: scale(0.98); }
+
+    .btn-outline {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      min-height: 48px; padding: 0 18px; border-radius: 14px;
+      background: #fff; border: 2px solid var(--terracotta);
+      color: var(--terracotta-dark); font-size: 14px; font-weight: 800;
+      transition: background 0.15s ease;
+    }
+    .btn-outline:hover { background: var(--terracotta-soft); }
+
+    .hero-note { font-size: 11.5px; font-weight: 700; color: var(--amber); }
+
+    /* ANIMATED FARMYARD STAGE */
+    .hero-frame {
+      position: relative;
+      border-radius: 22px; overflow: hidden;
+      border: 4px solid #fff;
+      box-shadow: var(--shadow-md);
+      background: #EA580C;
+      aspect-ratio: 4 / 3; width: 100%;
+      user-select: none;
+    }
+    .hero-visual-slot {
+      width: 100%; height: 100%; display: block;
+    }
+    .farm-stage-svg {
+      width: 100%; height: 100%; display: block;
+    }
+
+    /* Bird CSS Animations */
+    .bird-actor { cursor: pointer; transition: filter 0.15s ease; }
+    .bird-actor:hover { filter: drop-shadow(0 4px 10px rgba(254, 240, 138, 0.65)); }
+
+    @keyframes cloudDrift {
+      0% { transform: translateX(-35px); }
+      50% { transform: translateX(35px); }
+      100% { transform: translateX(-35px); }
+    }
+    @keyframes sunPulse {
+      0%, 100% { transform: scale(1); opacity: 0.72; }
+      50% { transform: scale(1.07); opacity: 0.92; }
+    }
+    @keyframes grassSway {
+      0%, 100% { transform: rotate(-4deg); }
+      50% { transform: rotate(5deg); }
+    }
+    @keyframes murgaHeadPeck {
+      0%, 40%, 100% { transform: rotate(0deg); }
+      52% { transform: rotate(24deg) translate(4px, 6px); }
+      60% { transform: rotate(8deg); }
+      70% { transform: rotate(26deg) translate(5px, 7px); }
+      82% { transform: rotate(0deg); }
+    }
+    @keyframes murgaTailSway {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-5deg); }
+    }
+    @keyframes murgaBreath {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    @keyframes murgiPatrol {
+      0%, 100% { transform: translateX(0px); }
+      45% { transform: translateX(22px); }
+      50% { transform: translateX(22px); }
+      95% { transform: translateX(0px); }
+    }
+    @keyframes murgiPeck {
+      0%, 25%, 65%, 100% { transform: rotate(0deg); }
+      38% { transform: rotate(-28deg) translate(-4px, 8px); }
+      48% { transform: rotate(-10deg); }
+      56% { transform: rotate(-30deg) translate(-5px, 9px); }
+    }
+    @keyframes chickHop1 {
+      0%, 100% { transform: translate(0px, 0px); }
+      25% { transform: translate(14px, -6px); }
+      50% { transform: translate(28px, 0px); }
+      75% { transform: translate(14px, -5px); }
+    }
+    @keyframes chickHop2 {
+      0%, 100% { transform: translate(0px, 0px); }
+      30% { transform: translate(-12px, -5px); }
+      60% { transform: translate(-24px, 0px); }
+      85% { transform: translate(-10px, -4px); }
+    }
+    @keyframes eyeBlink {
+      0%, 92%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.1); }
+    }
+    @keyframes birdPop {
+      0% { transform: scale(1); }
+      35% { transform: scale(1.13) translateY(-10px); }
+      70% { transform: scale(0.97); }
+      100% { transform: scale(1); }
+    }
+
+    .anim-cloud-1 { animation: cloudDrift 16s ease-in-out infinite; }
+    .anim-cloud-2 { animation: cloudDrift 22s ease-in-out infinite reverse; }
+    .anim-sun { transform-origin: 500px 105px; animation: sunPulse 5s ease-in-out infinite; }
+    .anim-grass { transform-origin: bottom center; animation: grassSway 2.8s ease-in-out infinite; }
+    .anim-murga-body { animation: murgaBreath 2.4s ease-in-out infinite; }
+    .anim-murga-head { transform-origin: 356px 245px; animation: murgaHeadPeck 4.8s ease-in-out infinite; }
+    .anim-murga-tail { transform-origin: 256px 265px; animation: murgaTailSway 3.1s ease-in-out infinite; }
+    .anim-murgi-walk { animation: murgiPatrol 7.5s ease-in-out infinite; }
+    .anim-murgi-head { transform-origin: 156px 295px; animation: murgiPeck 4.2s ease-in-out infinite; }
+    .anim-chick-1 { animation: chickHop1 4.4s ease-in-out infinite; }
+    .anim-chick-2 { animation: chickHop2 3.9s ease-in-out infinite; }
+    .anim-blink { transform-box: fill-box; transform-origin: center; animation: eyeBlink 4s infinite; }
+    .bird-pop { animation: birdPop 0.45s ease !important; }
+
+    /* Speech Bubble & Sound Button inside Hero Stage */
+    .stage-top-bar {
+      position: absolute; top: 10px; left: 10px; right: 10px;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      pointer-events: none;
+      z-index: 4;
+    }
+    .tap-bird-hint {
+      background: rgba(41, 28, 18, 0.78);
+      backdrop-filter: blur(4px);
+      color: #FEF3C7;
+      font-size: 11px; font-weight: 800;
+      padding: 5px 10px; border-radius: 999px;
+      border: 1px solid rgba(254, 243, 199, 0.35);
+    }
+    .sound-toggle-btn {
+      pointer-events: auto;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--espresso);
+      font-size: 11.5px; font-weight: 800;
+      padding: 5px 11px; border-radius: 999px;
+      border: 1.5px solid var(--border-strong);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.16);
+      display: inline-flex; align-items: center; gap: 4px;
+    }
+    .sound-toggle-btn:hover { background: #FEF3C7; }
+
+    .bird-bubble {
+      position: absolute;
+      background: #FFFBEB;
+      color: var(--terracotta-dark);
+      border: 2px solid var(--terracotta);
+      font-size: 13px; font-weight: 900;
+      padding: 5px 12px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(41, 28, 18, 0.25);
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(6px) scale(0.9);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 5;
+      white-space: nowrap;
+    }
+    .bird-bubble.show {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .hero-float-pill {
+      position: absolute; left: 10px; right: 10px; bottom: 10px;
+      background: rgba(41, 28, 18, 0.86);
+      backdrop-filter: blur(4px);
+      color: #FEF3C7; font-size: 12px; font-weight: 700;
+      padding: 7px 12px; border-radius: 12px;
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      z-index: 4;
+    }
+
+    /* =====================================================================
+       SECTIONS & HEADERS
+    ====================================================================== */
+    .section { padding: 22px 0; }
+    .sec-head {
+      display: flex; flex-wrap: wrap;
+      align-items: flex-end; justify-content: space-between;
+      gap: 8px; margin-bottom: 14px;
+    }
+    .sec-kicker {
+      font-size: 11.5px; font-weight: 900;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      color: var(--terracotta); margin-bottom: 2px;
+    }
+    .sec-title {
+      font-family: var(--font-serif);
+      font-size: clamp(22px, 4.4vw, 30px);
+      font-weight: 700; color: var(--espresso); line-height: 1.15;
+    }
+    .sec-tag {
+      font-size: 11.5px; font-weight: 800;
+      color: var(--forest-dark); background: var(--forest-soft);
+      padding: 5px 11px; border-radius: 999px;
+    }
+
+    /* =====================================================================
+       3. LIVE RATE LIST / CATALOG GRID
+    ====================================================================== */
+    .catalog-grid {
+      display: grid; grid-template-columns: 1fr; gap: 14px;
+    }
+    @media (min-width: 560px) { .catalog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (min-width: 920px) { .catalog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } }
+
+    .prod-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex; flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+    .prod-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+
+    @keyframes subtleBob {
+      0%, 100% { transform: scale(1.01) translateY(0px); }
+      50% { transform: scale(1.03) translateY(-3px); }
+    }
+    .prod-img-wrap {
+      position: relative; aspect-ratio: 4 / 3;
+      background: var(--espresso); overflow: hidden; cursor: pointer;
+    }
+    .prod-img-wrap img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.25s ease;
+      animation: subtleBob 4.5s ease-in-out infinite;
+    }
+    .prod-card:nth-child(2n) .prod-img-wrap img { animation-delay: 1.2s; }
+    .prod-card:nth-child(3n) .prod-img-wrap img { animation-delay: 2.3s; }
+    .prod-img-wrap:hover img { transform: scale(1.06); }
+
+    .status-pill {
+      position: absolute; top: 10px; left: 10px;
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 10.5px; font-weight: 800;
+      padding: 4px 10px; border-radius: 999px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+    }
+    .status-available { background: #DCFCE7; color: #166534; }
+    .status-limited { background: #FEF3C7; color: #92400E; }
+    .status-out_of_stock { background: #E7E5E4; color: #57534E; }
+    .status-dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+
+    .prod-price-badge {
+      position: absolute; bottom: 10px; right: 10px;
+      background: rgba(41, 28, 18, 0.92); color: #FEF3C7;
+      font-size: 13.5px; font-weight: 900;
+      padding: 5px 11px; border-radius: 10px;
+    }
+
+    .prod-body { padding: 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .prod-name { font-family: var(--font-serif); font-size: 17px; font-weight: 700; color: var(--espresso); }
+    .prod-sub { font-size: 12px; font-weight: 700; color: var(--terracotta); }
+    .prod-desc { font-size: 12.5px; color: var(--muted); flex: 1; }
+
+    .prod-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+    .btn-pick {
+      min-height: 42px; padding: 0 10px; border-radius: 11px;
+      background: var(--gold-soft); border: 1.5px solid #FCD34D;
+      color: #78350F; font-size: 12.5px; font-weight: 800;
+    }
+    .btn-card-wa {
+      min-height: 42px; padding: 0 10px; border-radius: 11px;
+      background: var(--forest-soft); border: 1.5px solid #86EFAC;
+      color: var(--forest-dark); font-size: 12.5px; font-weight: 800;
+      display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+    }
+    .btn-card-wa:hover { background: #BBF7D0; }
+
+    /* =====================================================================
+       3B. QUICK COMBO DEALS (EXTRA BACHAT)
+    ====================================================================== */
+    .combo-grid {
+      display: grid; grid-template-columns: 1fr; gap: 12px;
+    }
+    @media (min-width: 720px) {
+      .combo-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    }
+    .combo-card {
+      background: linear-gradient(160deg, #FFFBEB 0%, #FFFFFF 65%, #FEF3C7 100%);
+      border: 2px solid #F59E0B;
+      border-radius: var(--radius-md);
+      padding: 16px;
+      display: flex; flex-direction: column; gap: 8px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+    }
+    .combo-badge {
+      align-self: flex-start;
+      background: var(--terracotta);
+      color: #fff;
+      font-size: 10.5px; font-weight: 900;
+      letter-spacing: 0.04em; text-transform: uppercase;
+      padding: 3px 10px; border-radius: 999px;
+    }
+    .combo-title {
+      font-family: var(--font-serif);
+      font-size: 17px; font-weight: 700;
+      color: var(--espresso); line-height: 1.25;
+    }
+    .combo-items {
+      font-size: 13px; color: var(--espresso-mid); font-weight: 600; flex: 1;
+    }
+    .combo-price-row {
+      display: flex; align-items: baseline; justify-content: space-between;
+      padding-top: 6px; border-top: 1px dashed var(--border-strong);
+    }
+    .combo-price {
+      font-family: var(--font-serif);
+      font-size: 21px; font-weight: 700; color: var(--forest-dark);
+    }
+    .combo-save {
+      font-size: 11px; font-weight: 800; color: var(--terracotta-dark);
+      background: var(--terracotta-soft); padding: 2px 8px; border-radius: 999px;
+    }
+
+    /* =====================================================================
+       3C. KUKRUKUK GAME STATION — DESI EGG CATCHER
+    ====================================================================== */
+    .game-card {
+      background: linear-gradient(155deg, #FFFBEB 0%, #FFFFFF 55%, #FFEDD5 100%);
+      border: 2px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    @media (min-width: 640px) { .game-card { padding: 22px; } }
+
+    .game-hud {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 8px 12px;
+    }
+    .game-stats {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--espresso);
+    }
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--bg-warm);
+      border: 1px solid var(--border-strong);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+    }
+    .stat-pill.gold {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: #78350F;
+    }
+    .game-sound-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--espresso);
+      color: #FEF3C7;
+      font-size: 11.5px;
+      font-weight: 800;
+      transition: transform 0.14s ease;
+    }
+    .game-sound-btn:active { transform: scale(0.96); }
+
+    .game-canvas-wrap {
+      position: relative;
+      width: 100%;
+      height: 360px;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 3px solid var(--terracotta);
+      background: linear-gradient(180deg, #FDBA74 0%, #FEF3C7 55%, #84CC16 80%, #15803D 100%);
+      box-shadow: inset 0 4px 14px rgba(41, 28, 18, 0.16);
+      touch-action: none;
+      user-select: none;
+    }
+    @media (min-width: 640px) { .game-canvas-wrap { height: 400px; } }
+    #eggGameCanvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .game-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(41, 28, 18, 0.72);
+      backdrop-filter: blur(4px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 18px;
+      text-align: center;
+      color: #FFF9F0;
+      z-index: 4;
+    }
+    .game-overlay.hidden { display: none; }
+    .game-overlay h3 {
+      font-family: var(--font-serif);
+      font-size: clamp(20px, 4vw, 26px);
+      color: #FEF08A;
+    }
+    .game-overlay p {
+      font-size: 13.5px;
+      max-width: 380px;
+      color: #FFEDD5;
+    }
+    .reward-card {
+      background: linear-gradient(135deg, #FEF3C7 0%, #DCFCE7 100%);
+      border: 2px dashed var(--forest);
+      border-radius: 14px;
+      padding: 10px 14px;
+      color: var(--espresso);
+      font-size: 13px;
+      font-weight: 800;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+    }
+    .coupon-code {
+      display: inline-block;
+      background: var(--terracotta);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      padding: 4px 12px;
+      border-radius: 8px;
+    }
+
+    .game-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .game-arrow-btn {
+      flex: 1;
+      min-height: 48px;
+      border-radius: 14px;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFEDD5 100%);
+      border: 2px solid var(--border-strong);
+      color: var(--terracotta-dark);
+      font-size: 18px;
+      font-weight: 900;
+      box-shadow: 0 4px 0 var(--border-strong);
+      transition: transform 0.08s ease;
+    }
+    .game-arrow-btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 var(--border-strong);
+    }
+    .game-crow-btn {
+      min-height: 48px;
+      padding: 0 16px;
+      border-radius: 14px;
+      background: linear-gradient(180deg, #FDE047 0%, #F59E0B 100%);
+      border: 2px solid #B45309;
+      color: var(--espresso);
+      font-size: 13px;
+      font-weight: 900;
+      box-shadow: 0 4px 0 #B45309;
+      white-space: nowrap;
+    }
+    .game-crow-btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 #B45309;
+    }
+    .game-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    /* =====================================================================
+       4. INTERACTIVE WHATSAPP ORDER CALCULATOR
+    ====================================================================== */
+    .calc-card {
+      background: var(--surface);
+      border: 2px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 18px 16px;
+      box-shadow: var(--shadow-md);
+      display: flex; flex-direction: column; gap: 16px;
+    }
+    @media (min-width: 640px) { .calc-card { padding: 26px; } }
+
+    .step-label {
+      display: block; font-size: 11.5px; font-weight: 900;
+      text-transform: uppercase; letter-spacing: 0.05em;
+      color: var(--terracotta-dark); margin-bottom: 8px;
+    }
+
+    .pill-group { display: flex; flex-wrap: wrap; gap: 8px; }
+    .sel-pill {
+      min-height: 40px; padding: 6px 13px; border-radius: 12px;
+      background: var(--surface-soft); border: 1.5px solid var(--border-strong);
+      color: var(--espresso-mid); font-size: 13px; font-weight: 700;
+      transition: all 0.14s ease;
+    }
+    .sel-pill.active {
+      background: var(--terracotta); border-color: var(--terracotta); color: #fff;
+      box-shadow: 0 4px 12px rgba(194, 65, 12, 0.25);
+    }
+    .sel-pill.forest.active {
+      background: var(--forest); border-color: var(--forest);
+      box-shadow: 0 4px 12px rgba(21, 128, 61, 0.25);
+    }
+
+    .stepper-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 8px; }
+    .stepper-box {
+      display: inline-flex; align-items: center;
+      border: 1.5px solid var(--border-strong);
+      border-radius: 12px; overflow: hidden; background: var(--surface-soft);
+    }
+    .step-btn { width: 42px; height: 40px; font-size: 18px; font-weight: 900; color: var(--terracotta-dark); background: #fff; }
+    .step-btn:hover { background: var(--terracotta-soft); }
+    .step-val { min-width: 78px; text-align: center; font-size: 14px; font-weight: 800; padding: 0 8px; }
+
+    .input-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 600px) { .input-grid { grid-template-columns: 1fr 1fr; } }
+
+    .field {
+      width: 100%; min-height: 44px; padding: 10px 13px;
+      border-radius: 12px; border: 1.5px solid var(--border-strong);
+      background: var(--surface-soft); color: var(--espresso); outline: none;
+    }
+    .field:focus { border-color: var(--terracotta); box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.14); background: #fff; }
+
+    .total-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; background: var(--gold-soft); border: 1.5px solid var(--gold);
+      border-radius: 14px; padding: 12px 15px;
+    }
+    .total-sub { font-size: 11.5px; font-weight: 700; color: var(--amber); }
+    .total-amt { font-family: var(--font-serif); font-size: 25px; font-weight: 700; color: var(--espresso); line-height: 1.1; }
+
+    .msg-preview-box {
+      background: var(--forest-soft); border: 1.5px dashed var(--forest);
+      border-radius: 12px; padding: 11px 13px; font-size: 12.5px;
+      color: var(--forest-dark); white-space: pre-wrap; word-break: break-word;
+    }
+
+    .calc-actions { display: grid; grid-template-columns: 1fr; gap: 8px; }
+    @media (min-width: 520px) { .calc-actions { grid-template-columns: 1fr auto; } }
+    .btn-copy {
+      min-height: 48px; padding: 0 18px; border-radius: 14px;
+      background: #fff; border: 1.5px solid var(--border-strong);
+      color: var(--espresso); font-size: 13.5px; font-weight: 800;
+    }
+    .btn-copy:hover { background: var(--bg-warm); }
+
+    /* =====================================================================
+       5. WHY KUKRUKUK (TRUST STRIP) & CUSTOMER REVIEWS
+    ====================================================================== */
+    .trust-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    @media (min-width: 780px) { .trust-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; } }
+    .trust-card {
+      background: var(--surface); border: 1.5px solid var(--border);
+      border-radius: var(--radius-md); padding: 14px;
+      display: flex; flex-direction: column; gap: 6px; box-shadow: var(--shadow-sm);
+    }
+    .trust-icon {
+      width: 38px; height: 38px; border-radius: 11px;
+      background: var(--gold-soft); color: var(--terracotta-dark);
+      display: flex; align-items: center; justify-content: center; font-size: 18px;
+    }
+    .trust-title { font-size: 13.5px; font-weight: 800; color: var(--espresso); line-height: 1.25; }
+    .trust-desc { font-size: 12px; color: var(--muted); line-height: 1.35; }
+
+    .review-grid {
+      display: grid; grid-template-columns: 1fr; gap: 12px;
+    }
+    @media (min-width: 740px) {
+      .review-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    }
+    .review-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 15px;
+      display: flex; flex-direction: column; gap: 8px;
+      box-shadow: var(--shadow-sm);
+    }
+    .review-stars { color: #F59E0B; font-size: 14px; letter-spacing: 1px; }
+    .review-text { font-size: 13px; color: var(--espresso-mid); font-style: italic; flex: 1; }
+    .review-author {
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 12px; font-weight: 800; color: var(--espresso);
+      padding-top: 8px; border-top: 1px solid var(--bg-warm);
+    }
+    .verified-tag {
+      font-size: 10.5px; font-weight: 800; color: var(--forest-dark);
+      background: var(--forest-soft); padding: 2px 8px; border-radius: 999px;
+    }
+
+    /* =====================================================================
+       6. FARM PHOTO GALLERY
+    ====================================================================== */
+    .gallery-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    @media (min-width: 768px) { .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; } }
+    .gal-tile {
+      position: relative; border-radius: 16px; overflow: hidden;
+      border: 1.5px solid var(--border); background: var(--espresso);
+      aspect-ratio: 4 / 3; padding: 0;
+    }
+    .gal-tile img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.25s ease; }
+    .gal-tile:hover img { transform: scale(1.05); }
+    .gal-cap {
+      position: absolute; inset-inline: 0; bottom: 0;
+      padding: 20px 10px 8px;
+      background: linear-gradient(to top, rgba(41, 28, 18, 0.86), transparent);
+      color: #fff; font-size: 12px; font-weight: 700; text-align: left;
+    }
+
+    /* =====================================================================
+       7. FAQ ACCORDION
+    ====================================================================== */
+    .faq-list { display: flex; flex-direction: column; gap: 10px; }
+    .faq-item {
+      background: var(--surface); border: 1.5px solid var(--border);
+      border-radius: var(--radius-md); overflow: hidden;
+    }
+    .faq-q {
+      width: 100%; text-align: left; padding: 14px 16px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; font-size: 14.5px; font-weight: 800; color: var(--espresso);
+    }
+    .faq-a {
+      display: none; padding: 10px 16px 14px;
+      font-size: 13.5px; color: var(--muted);
+      border-top: 1px solid var(--bg-warm);
+    }
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .faq-chev { transform: rotate(180deg); }
+    .faq-chev { transition: transform 0.2s ease; color: var(--terracotta); }
+
+    /* =====================================================================
+       8. FOOTER & WHATSAPP SHARE QR CARD
+    ====================================================================== */
+    .site-footer {
+      margin-top: 28px; background: var(--espresso); color: #F5EBDD;
+      padding: 28px 0 32px; text-align: center;
+    }
+    .footer-emblem {
+      width: 52px; height: 52px; border-radius: 14px; overflow: hidden;
+      margin: 0 auto 10px; border: 2px solid var(--gold); background: var(--terracotta);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .footer-emblem svg { width: 100%; height: 100%; display: block; }
+    .footer-brand { font-family: var(--font-serif); font-size: 21px; font-weight: 700; color: #FEF3C7; margin-bottom: 4px; }
+    .footer-meta { font-size: 13px; color: #D6BFA3; margin-bottom: 12px; }
+    .footer-links { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; font-size: 12.5px; font-weight: 700; color: #FDE68A; margin-bottom: 16px; }
+
+    .share-qr-box {
+      max-width: 420px;
+      margin: 0 auto 18px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(254, 243, 199, 0.28);
+      border-radius: 18px;
+      padding: 14px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-align: left;
+    }
+    .qr-svg-wrap {
+      width: 78px; height: 78px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 6px;
+      flex-shrink: 0;
+    }
+    .btn-share-wa {
+      display: inline-flex; align-items: center; gap: 6px;
+      min-height: 36px; padding: 0 12px;
+      border-radius: 10px;
+      background: #FEF3C7; color: var(--espresso);
+      font-size: 12px; font-weight: 800;
+      margin-top: 6px;
+    }
+    .btn-share-wa:hover { background: #FDE68A; }
+
+    .btn-owner-subtle {
+      margin-top: 14px; display: inline-flex; align-items: center; gap: 6px;
+      padding: 8px 14px; border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px dashed rgba(254, 243, 199, 0.45);
+      color: #FEF3C7; font-size: 12px; font-weight: 700;
+    }
+    .btn-owner-subtle:hover { background: rgba(255, 255, 255, 0.16); }
+
+    /* =====================================================================
+       9. FLOATING WHATSAPP & MOBILE STICKY BAR
+    ====================================================================== */
+    .wa-fab {
+      display: none; position: fixed; right: 20px; bottom: 20px; z-index: 45;
+      width: 58px; height: 58px; border-radius: 50%;
+      background: var(--forest); color: #fff;
+      align-items: center; justify-content: center;
+      border: 3px solid #fff;
+      box-shadow: 0 10px 26px rgba(21, 128, 61, 0.45);
+      transition: transform 0.16s ease;
+    }
+    .wa-fab:hover { transform: scale(1.08); }
+
+    .mobile-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 45;
+      background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(8px);
+      border-top: 1.5px solid var(--border-strong);
+      padding: 8px 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+    }
+    @media (min-width: 768px) {
+      .wa-fab { display: flex; }
+      .mobile-bar { display: none; }
+    }
+
+    /* =====================================================================
+       10. MODALS (Lightbox, Safe WhatsApp Fallback, Owner Studio)
+    ====================================================================== */
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 80;
+      background: rgba(41, 28, 18, 0.82); backdrop-filter: blur(4px);
+      display: none; align-items: center; justify-content: center; padding: 12px;
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal-card {
+      background: #fff; width: 100%; max-width: 680px; max-height: 92vh;
+      border-radius: 22px; overflow: hidden;
+      display: flex; flex-direction: column;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+    }
+    .modal-head {
+      padding: 14px 18px; background: var(--surface-soft);
+      border-bottom: 1.5px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .modal-head h2 { font-family: var(--font-serif); font-size: 18px; font-weight: 700; color: var(--espresso); }
+    .btn-close { width: 36px; height: 36px; border-radius: 10px; background: var(--bg-warm); color: var(--espresso); font-size: 16px; font-weight: 900; }
+    .modal-body { padding: 16px 18px; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; }
+    .modal-foot {
+      padding: 12px 18px; border-top: 1.5px solid var(--border);
+      background: var(--surface-soft);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+    }
+
+    .owner-tabs {
+      display: flex; gap: 4px; overflow-x: auto;
+      padding: 10px 18px 0; background: var(--surface-soft);
+      border-bottom: 1.5px solid var(--border);
+    }
+    .owner-tab-btn {
+      padding: 8px 12px; font-size: 12.5px; font-weight: 800;
+      color: var(--muted); border-bottom: 3px solid transparent; white-space: nowrap;
+    }
+    .owner-tab-btn.active { color: var(--terracotta); border-bottom-color: var(--terracotta); }
+
+    .owner-row {
+      background: var(--surface-soft); border: 1.5px solid var(--border);
+      border-radius: 14px; padding: 12px;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .thumb-preview {
+      width: 64px; height: 48px; border-radius: 8px;
+      object-fit: cover; border: 1px solid var(--border-strong); flex-shrink: 0;
+    }
+    .btn-sm-dark {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 36px; padding: 0 11px; border-radius: 9px;
+      background: var(--espresso); color: #FEF3C7;
+      font-size: 11.5px; font-weight: 800; cursor: pointer;
+    }
+    .btn-sm-outline {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 36px; padding: 0 11px; border-radius: 9px;
+      background: #fff; border: 1.5px solid var(--border-strong);
+      color: var(--espresso); font-size: 11.5px; font-weight: 800;
+    }
+
+    .lightbox-inner {
+      width: 100%; max-width: 720px;
+      display: flex; flex-direction: column; align-items: center; gap: 10px;
+    }
+    .lightbox-inner img {
+      width: 100%; max-height: 74vh; object-fit: contain;
+      border-radius: 16px; border: 3px solid rgba(255, 255, 255, 0.35); background: var(--espresso);
+    }
+    .lightbox-nav {
+      width: 100%; display: flex; align-items: center; justify-content: space-between;
+      gap: 10px; color: #fff; font-size: 14px; font-weight: 700;
+    }
+
+    .toast {
+      position: fixed; top: 72px; right: 14px; z-index: 100;
+      background: var(--espresso); color: #FEF3C7;
+      padding: 10px 15px; border-radius: 12px;
+      font-size: 12.5px; font-weight: 700;
+      border-left: 4px solid var(--gold);
+      box-shadow: var(--shadow-md); display: none;
+    }
+    .toast.show { display: block; }
+  </style>
+</head>
+<body>
+
+  <!-- =====================================================================
+       1. STICKY HEADER & LIVE STOCK TICKER
+  ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="Kukrukuk Home">
+        <div class="brand-emblem" id="hdrLogo">
+          <!-- Direct Inline Brand Logo SVG (renders immediately) -->
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true">
+            <rect width="120" height="120" rx="28" fill="#C2410C"/>
+            <rect x="8" y="8" width="104" height="104" rx="22" fill="none" stroke="#FEF3C7" stroke-width="3" stroke-dasharray="6 4"/>
+            <path d="M30 78 C30 50, 52 42, 67 54 C75 40, 88 43, 88 55 C96 62, 90 80, 72 86 C54 90, 34 86, 30 78 Z" fill="#FFF9F0"/>
+            <path d="M68 42 C70 28, 82 26, 85 37 C91 31, 98 37, 92 48 Z" fill="#F59E0B"/>
+            <polygon points="89,48 103,54 89,59" fill="#F59E0B"/>
+            <circle cx="80" cy="47" r="3.2" fill="#291C12"/>
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name" id="hdrBrandName">Kukrukuk</div>
+          <div class="brand-sub" id="hdrSub">Live Desi Farm</div>
+        </div>
+      </a>
+
+      <div class="header-right">
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="hinglish">Hinglish</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+          <button type="button" class="lang-btn" data-lang="or">ଓଡ଼ିଆ</button>
+        </div>
+        <button type="button" class="hdr-order-btn" id="hdrWaBtn">💬 <span id="hdrWaLabel">Order</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="live-ticker-bar">
+    <div class="container live-ticker-inner">
+      <span class="live-badge"><span class="pulse-dot"></span><span id="liveBadgeLabel">LIVE FARM UPDATE</span></span>
+      <span id="liveTickerText">Subah ke 38 Fresh Desi Eggs &amp; 12 Live Murga ready • Next batch booking open</span>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ===================================================================
+         2. HERO SECTION WITH DIRECT INLINE ANIMATED FARMYARD
+    ==================================================================== -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-card">
+          <div class="hero-grid">
+            <div>
+              <div class="hero-pill" id="heroPill">100% Free-Range • Live Farm Only</div>
+              <h1 class="hero-headline" id="heroHeadline">Kukrukuk — Gaon Ke Taaza Live Desi Murga, Anda Aur Chuze</h1>
+              <p class="hero-subtitle" id="heroSubtitle">Healthy, active free-range live birds raised naturally — seedhe farm se.</p>
+
+              <div class="chip-row">
+                <span class="meta-chip" id="heroChip1">🌿 100% Free-Range</span>
+                <span class="meta-chip" id="heroChip2">🐓 Healthy &amp; Active Birds</span>
+                <span class="meta-chip" id="heroChip3">⚖️ Live Weighing</span>
+              </div>
+
+              <div class="hero-ctas">
+                <button type="button" class="btn-wa" id="heroWaBtn">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.08c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.2-1.18-1.57-1.18-2.99 0-1.43.75-2.13 1.01-2.42.27-.29.59-.36.79-.36.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.02.97.3.15.49.22.57.34.07.13.07.72-.17 1.4z"/>
+                  </svg>
+                  <span id="heroWaLabel">Order on WhatsApp</span>
+                </button>
+                <a href="#rates" class="btn-outline" id="heroRatesBtn">Rate List ↓</a>
+                <a href="#game" class="btn-outline" id="heroGameBtn" style="border-color:var(--gold);background:var(--gold-soft);color:#78350F;">🎮 Play Game</a>
+              </div>
+              <div class="hero-note" id="heroNote">*Illustrative live farm rates — Owner can edit anytime.</div>
+            </div>
+
+            <!-- Interactive Live Farmyard Container -->
+            <div class="hero-frame" id="heroStageWrap">
+              <div class="stage-top-bar">
+                <span class="tap-bird-hint" id="tapBirdHint">👆 Tap Murga / Chuze!</span>
+                <button type="button" class="sound-toggle-btn" id="btnSoundToggle" aria-label="Toggle Farm Sound">
+                  🔊 <span id="soundToggleLabel">Sound ON</span>
+                </button>
+              </div>
+              <div class="bird-bubble" id="birdSpeechBubble" style="top:48px;right:24px;">Kukru-ku! 🐓</div>
+              <div id="heroVisualSlot" class="hero-visual-slot">
+                <!-- Direct Inline Animated Farmyard SVG (renders immediately) -->
+                <svg class="farm-stage-svg" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated Live Desi Farmyard">
+                  <defs>
+                    <linearGradient id="stSky" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#EA580C"/>
+                      <stop offset="46%" stop-color="#FBBF24"/>
+                      <stop offset="100%" stop-color="#FEF3C7"/>
+                    </linearGradient>
+                    <linearGradient id="stMurgaBody" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#B45309"/>
+                      <stop offset="55%" stop-color="#9A3412"/>
+                      <stop offset="100%" stop-color="#451A03"/>
+                    </linearGradient>
+                    <linearGradient id="stMurgiBody" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#D97706"/>
+                      <stop offset="100%" stop-color="#78350F"/>
+                    </linearGradient>
+                  </defs>
+
+                  <!-- Morning Village Sky & Sun -->
+                  <rect width="640" height="480" fill="url(#stSky)"/>
+                  <circle class="anim-sun" cx="500" cy="105" r="72" fill="#FFFBEB"/>
+
+                  <!-- Drifting Soft Clouds -->
+                  <g class="anim-cloud-1" fill="#FFFBEB" opacity="0.65">
+                    <ellipse cx="140" cy="88" rx="46" ry="18"/>
+                    <ellipse cx="172" cy="82" rx="34" ry="16"/>
+                    <ellipse cx="114" cy="92" rx="28" ry="13"/>
+                  </g>
+                  <g class="anim-cloud-2" fill="#FFFBEB" opacity="0.5">
+                    <ellipse cx="360" cy="68" rx="38" ry="14"/>
+                    <ellipse cx="386" cy="64" rx="28" ry="12"/>
+                  </g>
+
+                  <!-- Rolling Green Hills & Wooden Farm Fence -->
+                  <path d="M0 318 Q180 262 380 308 T640 288 L640 480 L0 480 Z" fill="#65A30D"/>
+                  <g stroke="#78350F" stroke-width="7" opacity="0.5">
+                    <line x1="65" y1="258" x2="65" y2="338"/><line x1="175" y1="258" x2="175" y2="338"/>
+                    <line x1="285" y1="258" x2="285" y2="338"/><line x1="560" y1="252" x2="560" y2="332"/>
+                    <line x1="0" y1="280" x2="640" y2="280"/><line x1="0" y1="308" x2="640" y2="308"/>
+                  </g>
+                  <path d="M0 348 Q240 318 460 342 T640 328 L640 480 L0 480 Z" fill="#15803D"/>
+
+                  <!-- Scattered Grain Seeds on Soil -->
+                  <g fill="#FDE047" opacity="0.9">
+                    <ellipse cx="220" cy="398" rx="5" ry="2.5"/><ellipse cx="234" cy="404" rx="4" ry="2"/>
+                    <ellipse cx="475" cy="402" rx="5" ry="2.5"/><ellipse cx="490" cy="396" rx="4" ry="2"/>
+                    <ellipse cx="520" cy="408" rx="4.5" ry="2"/>
+                  </g>
+
+                  <!-- ACTOR 1: PECKING DESI MURGI (Left) -->
+                  <g id="actorMurgi" class="bird-actor anim-murgi-walk" data-bird="murgi">
+                    <ellipse cx="145" cy="396" rx="68" ry="12" fill="#052E16" opacity="0.35"/>
+                    <g stroke="#D97706" stroke-width="8" stroke-linecap="round">
+                      <line x1="132" y1="342" x2="128" y2="392"/><line x1="160" y1="342" x2="165" y2="392"/>
+                    </g>
+                    <path d="M90 302 C52 276, 56 244, 88 252 C82 274, 92 288, 112 296 Z" fill="#78350F"/>
+                    <ellipse cx="140" cy="312" rx="62" ry="46" fill="url(#stMurgiBody)"/>
+                    <g fill="#FEF3C7" opacity="0.65">
+                      <circle cx="122" cy="310" r="3.5"/><circle cx="140" cy="304" r="3.5"/><circle cx="155" cy="314" r="3.5"/>
+                    </g>
+                    <g class="anim-murgi-head">
+                      <path d="M164 290 C172 254, 186 238, 202 240 C216 242, 220 264, 208 296 Z" fill="#C2410C"/>
+                      <path d="M188 240 C190 226, 200 225, 203 236 C209 226, 218 229, 214 242 Z" fill="#DC2626"/>
+                      <polygon points="214,250 232,256 213,262" fill="#F59E0B"/>
+                      <circle class="anim-blink" cx="205" cy="250" r="4.5" fill="#FDE047"/>
+                      <circle cx="206" cy="250" r="2.2" fill="#291C12"/>
+                    </g>
+                  </g>
+
+                  <!-- ACTOR 2: HERO FREE-RANGE DESI MURGA (Center-Right) -->
+                  <g id="actorMurga" class="bird-actor anim-murga-body" data-bird="murga">
+                    <ellipse cx="332" cy="404" rx="115" ry="16" fill="#052E16" opacity="0.4"/>
+                    <g class="anim-murga-tail">
+                      <path d="M266 266 C172 190, 148 106, 230 100 C188 142, 202 206, 280 256 Z" fill="#065F46"/>
+                      <path d="M256 280 C146 230, 124 148, 200 132 C168 174, 188 230, 272 272 Z" fill="#0F766E"/>
+                    </g>
+                    <g stroke="#D97706" stroke-width="10" stroke-linecap="round">
+                      <line x1="316" y1="336" x2="310" y2="400"/><line x1="354" y1="336" x2="362" y2="400"/>
+                    </g>
+                    <ellipse cx="326" cy="288" rx="82" ry="60" transform="rotate(-10 326 288)" fill="url(#stMurgaBody)"/>
+                    <g class="anim-murga-head">
+                      <path d="M350 248 C360 188, 378 154, 404 152 C422 152, 430 184, 416 248 C404 282, 362 288, 350 248 Z" fill="#EA580C"/>
+                      <path d="M376 156 C372 126, 392 114, 402 138 C408 110, 430 112, 430 140 C442 122, 456 134, 444 158 Z" fill="#DC2626"/>
+                      <ellipse cx="424" cy="182" rx="8" ry="12" fill="#DC2626"/>
+                      <polygon points="426,160 458,169 426,180" fill="#F59E0B"/>
+                      <circle class="anim-blink" cx="412" cy="160" r="6.8" fill="#FEF08A"/>
+                      <circle cx="414" cy="160" r="3.4" fill="#291C12"/>
+                    </g>
+                  </g>
+
+                  <!-- ACTOR 3 & 4: BOBBING DESI CHICKS (Bottom Right) -->
+                  <g id="actorChick1" class="bird-actor anim-chick-1" data-bird="chick">
+                    <ellipse cx="492" cy="404" rx="28" ry="7" fill="#052E16" opacity="0.35"/>
+                    <line x1="486" y1="382" x2="484" y2="401" stroke="#EA580C" stroke-width="4" stroke-linecap="round"/>
+                    <line x1="498" y1="382" x2="500" y2="401" stroke="#EA580C" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="490" cy="364" r="24" fill="#FACC15"/>
+                    <circle cx="508" cy="342" r="17" fill="#FDE047"/>
+                    <polygon points="523,340 535,345 523,349" fill="#EA580C"/>
+                    <circle class="anim-blink" cx="514" cy="340" r="2.8" fill="#291C12"/>
+                  </g>
+
+                  <g id="actorChick2" class="bird-actor anim-chick-2" data-bird="chick">
+                    <ellipse cx="566" cy="408" rx="25" ry="6" fill="#052E16" opacity="0.35"/>
+                    <line x1="560" y1="388" x2="558" y2="405" stroke="#EA580C" stroke-width="4" stroke-linecap="round"/>
+                    <line x1="572" y1="388" x2="574" y2="405" stroke="#EA580C" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="568" cy="370" r="22" fill="#F59E0B"/>
+                    <circle cx="552" cy="350" r="15" fill="#FBBF24"/>
+                    <polygon points="538,348 527,352 538,356" fill="#EA580C"/>
+                    <circle class="anim-blink" cx="546" cy="348" r="2.6" fill="#291C12"/>
+                  </g>
+
+                  <!-- Swaying Foreground Grass Tufts -->
+                  <g fill="#4D7C0F">
+                    <path class="anim-grass" d="M36 430 Q30 398 20 385 Q38 400 42 430 Z"/>
+                    <path class="anim-grass" d="M46 430 Q52 396 64 382 Q50 402 52 430 Z"/>
+                    <path class="anim-grass" d="M242 434 Q236 404 226 392 Q244 406 248 434 Z"/>
+                    <path class="anim-grass" d="M604 432 Q598 400 588 388 Q606 404 610 432 Z"/>
+                  </g>
+                </svg>
+              </div>
+              <div class="hero-float-pill">
+                <span id="heroFloatText">Live Healthy Birds</span>
+                <span id="heroFloatBrand">Kukrukuk</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. LIVE RATE LIST / CATALOG CARDS
+    ==================================================================== -->
+    <section class="section" id="rates">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker" id="ratesKicker">Seedhe Farm Se</div>
+            <h2 class="sec-title" id="ratesTitle">Live Rate List</h2>
+          </div>
+          <span class="sec-tag" id="ratesTag">Live Birds, Eggs &amp; Chicks Only</span>
+        </div>
+        <div class="catalog-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3B. QUICK COMBO DEALS (EXTRA BACHAT)
+    ==================================================================== -->
+    <section class="section" id="combos">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker" id="comboKicker">Fast 1-Tap Booking</div>
+            <h2 class="sec-title" id="comboTitle">Farm Combos — Extra Bachat</h2>
+          </div>
+          <span class="sec-tag" id="comboTag">Most Ordered Packs</span>
+        </div>
+        <div class="combo-grid" id="comboGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3C. KUKRUKUK GAME STATION — DESI EGG CATCHER
+    ==================================================================== -->
+    <section class="section" id="game">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker" id="gameKicker">Play &amp; Win Farm Bonus</div>
+            <h2 class="sec-title" id="gameTitle">Kukrukuk Game Station — Desi Egg Catcher</h2>
+          </div>
+          <span class="sec-tag" id="gameTag">50+ Points = KUKRU10 Bonus!</span>
+        </div>
+
+        <div class="game-card">
+          <div class="game-hud">
+            <div class="game-stats">
+              <span class="stat-pill">🥚 <span id="lblGameScore">Score</span>: <strong id="gameScoreVal">0</strong></span>
+              <span class="stat-pill gold">🏆 <span id="lblGameBest">Best</span>: <strong id="gameBestVal">0</strong></span>
+              <span class="stat-pill">❤️ <strong id="gameLivesVal">3</strong></span>
+              <span class="stat-pill">⏱️ <strong id="gameTimeVal">30s</strong></span>
+            </div>
+            <button type="button" class="game-sound-btn" id="btnGameSoundToggle">
+              🔊 <span id="gameSoundLbl">Sound ON</span>
+            </button>
+          </div>
+
+          <div class="game-canvas-wrap" id="gameCanvasWrap">
+            <canvas id="eggGameCanvas" aria-label="Desi Egg Catcher Game"></canvas>
+
+            <div class="game-overlay" id="gameOverlay">
+              <h3 id="gameOverlayTitle">Desi Egg Catcher 🧺</h3>
+              <p id="gameOverlayDesc">Move the woven bamboo basket to catch fresh brown eggs (+10) &amp; golden eggs (+25). Dodge mud stones!</p>
+              <div id="gameRewardBox" class="reward-card" style="display:none;">
+                <span id="gameRewardText">🎉 Awesome! You unlocked a Farm Bonus!</span>
+                <span class="coupon-code">KUKRU10</span>
+                <button type="button" class="btn-wa" id="btnClaimRewardWa" style="min-height:40px;font-size:13px;padding:0 16px;">
+                  💬 <span id="btnClaimRewardLbl">Claim Bonus on WhatsApp</span>
+                </button>
+              </div>
+              <button type="button" class="btn-wa" id="btnGameStart" style="min-height:46px;padding:0 24px;font-size:15px;">
+                ▶ <span id="btnGameStartLbl">Start Playing</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="game-controls">
+            <button type="button" class="game-arrow-btn" id="btnGameLeft" aria-label="Move Left">◀</button>
+            <button type="button" class="game-crow-btn" id="btnGameCrow">🐓 <span id="btnGameCrowLbl">Kukru-ku!</span></button>
+            <button type="button" class="game-arrow-btn" id="btnGameRight" aria-label="Move Right">▶</button>
+          </div>
+
+          <div class="game-legend">
+            <span id="legBrown">🥚 Brown Egg: +10</span>
+            <span id="legGold">✨ Golden Egg: +25</span>
+            <span id="legMud">🪨 Mud Stone: -1 Life</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. INTERACTIVE WHATSAPP ORDER CALCULATOR
+    ==================================================================== -->
+    <section class="section" id="order">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker" id="orderKicker">Direct Farm Booking</div>
+            <h2 class="sec-title" id="orderTitle">WhatsApp Order Calculator</h2>
+          </div>
+          <span class="sec-tag" id="orderTag">Honest Live Weighing</span>
+        </div>
+
+        <div class="calc-card">
+          <div>
+            <span class="step-label" id="lblStep1">1. Item Chunein</span>
+            <div class="pill-group" id="calcProductPills"></div>
+          </div>
+
+          <div>
+            <span class="step-label" id="lblStep2">2. Quantity / Unit Chunein</span>
+            <div class="pill-group" id="calcQtyPills"></div>
+            <div class="stepper-row">
+              <div class="stepper-box">
+                <button type="button" class="step-btn" id="btnStepDec" aria-label="Decrease">−</button>
+                <span class="step-val" id="stepValLabel">1 kg</span>
+                <button type="button" class="step-btn" id="btnStepInc" aria-label="Increase">+</button>
+              </div>
+              <span style="font-size:12px;color:var(--muted);font-weight:700;" id="stepHelperNote"></span>
+            </div>
+          </div>
+
+          <div>
+            <span class="step-label" id="lblStep3">3. Handover Mode</span>
+            <div class="pill-group" id="calcModePills"></div>
+          </div>
+
+          <div class="input-grid">
+            <input type="text" id="custName" class="field" placeholder="Your Name (Optional)" />
+            <input type="text" id="custNote" class="field" placeholder="Landmark / Note / Preferred Time" />
+          </div>
+
+          <div class="total-bar">
+            <div>
+              <div class="total-sub" id="lblTotalSub">Estimated Total (Final on Live Weighing)</div>
+              <div class="total-amt" id="lblTotalAmt">~₹450</div>
+            </div>
+            <span class="sec-tag" id="lblSelectedBadge">Live Desi Murga</span>
+          </div>
+
+          <div class="msg-preview-box" id="waPreviewBox"></div>
+
+          <div class="calc-actions">
+            <button type="button" class="btn-wa" id="btnSendCalcWa" style="min-height:50px;">
+              <span id="lblSendCalcWa">Send Order on WhatsApp</span>
+            </button>
+            <button type="button" class="btn-copy" id="btnCopyCalcMsg">Copy Order Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. WHY KUKRUKUK (TRUST STRIP) + LOCAL CUSTOMER REVIEWS
+    ==================================================================== -->
+    <section class="section" id="why">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker" id="whyKicker">Farm Promise</div>
+            <h2 class="sec-title" id="whyTitle">Why Kukrukuk</h2>
+          </div>
+        </div>
+        <div class="trust-grid" id="trustGrid"></div>
+
+        <div class="sec-head" style="margin-top:26px;">
+          <div>
+            <div class="sec-kicker" id="revKicker">Gaon &amp; Town Bharosa</div>
+            <h2 class="sec-title" id="revTitle">Local Customer Reviews</h2>
+          </div>
+          <span class="sec-tag" id="revTag">4.9★ Happy Buyers</span>
+        </div>
+        <div class="review-grid" id="reviewGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. FARM PHOTO GALLERY WITH LIGHTBOX
+    ==================================================================== -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker" id="galKicker">Our Village Farm</div>
+            <h2 class="sec-title" id="galTitle">Farm Photo Gallery</h2>
+          </div>
+          <span class="sec-tag" id="galHint">Tap Photo to Zoom</span>
+        </div>
+        <div class="gallery-grid" id="galleryGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. FAQ ACCORDION
+    ==================================================================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="sec-kicker" id="faqKicker">Questions &amp; Answers</div>
+            <h2 class="sec-title" id="faqTitle">Frequently Asked Questions</h2>
+          </div>
+        </div>
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       8. FOOTER WITH OFFLINE QR & WHATSAPP SHARE CARD
+  ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-emblem" id="ftrLogo">
+        <!-- Direct Inline Brand Logo SVG (renders immediately) -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true">
+          <rect width="120" height="120" rx="28" fill="#C2410C"/>
+          <rect x="8" y="8" width="104" height="104" rx="22" fill="none" stroke="#FEF3C7" stroke-width="3" stroke-dasharray="6 4"/>
+          <path d="M30 78 C30 50, 52 42, 67 54 C75 40, 88 43, 88 55 C96 62, 90 80, 72 86 C54 90, 34 86, 30 78 Z" fill="#FFF9F0"/>
+          <path d="M68 42 C70 28, 82 26, 85 37 C91 31, 98 37, 92 48 Z" fill="#F59E0B"/>
+          <polygon points="89,48 103,54 89,59" fill="#F59E0B"/>
+          <circle cx="80" cy="47" r="3.2" fill="#291C12"/>
+        </svg>
+      </div>
+      <div class="footer-brand" id="ftrBrandName">Kukrukuk</div>
+      <div class="footer-meta" id="ftrMeta">Your Village / Town • 6:00 AM – 7:00 PM</div>
+      <div class="footer-links">
+        <a href="#rates" id="ftrLinkRates">Rate List</a>
+        <a href="#combos" id="ftrLinkCombos">Farm Combos</a>
+        <a href="#game" id="ftrLinkGame">Game Station</a>
+        <a href="#order" id="ftrLinkOrder">Order Calculator</a>
+        <a href="#gallery" id="ftrLinkGal">Gallery</a>
+        <a href="#faq" id="ftrLinkFaq">FAQ</a>
+      </div>
+
+      <!-- Offline SVG QR & 1-Tap WhatsApp Forward Card -->
+      <div class="share-qr-box">
+        <div class="qr-svg-wrap" id="ftrQrSlot"></div>
+        <div>
+          <div style="font-size:13.5px;font-weight:800;color:#FEF3C7;" id="shareCardTitle">Doston Ko Bhejein (Share Farm Link)</div>
+          <div style="font-size:11.5px;color:#D6BFA3;margin-top:2px;" id="shareCardSub">Scan QR ya WhatsApp par family &amp; neighbors ko seedha share karein.</div>
+          <button type="button" class="btn-share-wa" id="btnShareShopWa">
+            📲 <span id="shareCardBtnLbl">Share Shop Link on WhatsApp</span>
+          </button>
+        </div>
+      </div>
+
+      <div>
+        <button type="button" class="btn-wa" id="ftrWaBtn" style="min-height:44px;margin:0 auto;">
+          <span id="ftrWaLabel">Order on WhatsApp</span>
+        </button>
+      </div>
+      <div style="margin-top:14px;font-size:12px;color:#C4AE96;" id="ftrCopy">© 2026 Kukrukuk • Live Desi Birds, Fresh Eggs &amp; Chicks Only.</div>
+      <div>
+        <button type="button" class="btn-owner-subtle" id="btnOpenOwner">
+          ⚙️ Owner: Edit &amp; Download Website
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       9. FLOATING WHATSAPP & MOBILE STICKY BAR
+  ====================================================================== -->
+  <button type="button" class="wa-fab" id="fabWaBtn" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.08c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.2-1.18-1.57-1.18-2.99 0-1.43.75-2.13 1.01-2.42.27-.29.59-.36.79-.36.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.05.91 2.2.07.15.12.32.02.52-.1.2-.15.32-.3.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.02.97.3.15.49.22.57.34.07.13.07.72-.17 1.4z"/>
+    </svg>
+  </button>
+
+  <div class="mobile-bar">
+    <button type="button" class="btn-wa" id="mobWaBtn" style="min-height:44px;font-size:13px;padding:0 10px;">
+      💬 <span id="mobWaLabel">WhatsApp Order</span>
+    </button>
+    <a href="#order" class="btn-outline" style="min-height:44px;font-size:13px;padding:0 10px;">
+      🧮 <span id="mobCalcLabel">Order Calculator</span>
+    </a>
+  </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightboxModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Gallery Zoom">
+    <div class="lightbox-inner">
+      <button type="button" class="btn-close" id="btnCloseLb" style="align-self:flex-end;" aria-label="Close">✕</button>
+      <img id="lbImg" alt="Kukrukuk Farm Preview" />
+      <div class="lightbox-nav">
+        <button type="button" class="btn-sm-outline" id="btnLbPrev">← Prev</button>
+        <span id="lbCap" style="text-align:center;"></span>
+        <button type="button" class="btn-sm-outline" id="btnLbNext">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SAFE WHATSAPP FALLBACK MODAL -->
+  <div id="noNumModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="noNumTitle">
+    <div class="modal-card" style="max-width:480px;">
+      <div class="modal-head">
+        <h2 id="noNumTitle">Order Message Ready</h2>
+        <button type="button" class="btn-close" id="btnCloseNoNum" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p id="noNumDesc" style="font-size:13px;color:var(--espresso-mid);"></p>
+        <div class="msg-preview-box" id="noNumMsgBox"></div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;">
+          <button type="button" class="btn-wa" id="btnCopyNoNum" style="flex:1;min-height:44px;">Copy Message</button>
+          <button type="button" class="btn-outline" id="btnOpenOwnerFromHelper" style="min-height:44px;">Owner Settings</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OWNER STUDIO MODAL -->
+  <div id="ownerModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="ownerTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="ownerTitle">⚙️ Owner: Edit &amp; Download Website</h2>
+        <button type="button" class="btn-close" id="btnCloseOwner" aria-label="Close">✕</button>
+      </div>
+      <div class="owner-tabs" role="tablist">
+        <button type="button" class="owner-tab-btn active" data-otab="shop">Shop &amp; WhatsApp</button>
+        <button type="button" class="owner-tab-btn" data-otab="rates">Rates &amp; Stock</button>
+        <button type="button" class="owner-tab-btn" data-otab="photos">Photos</button>
+        <button type="button" class="owner-tab-btn" data-otab="bio">Bio &amp; Export</button>
+      </div>
+      <div class="modal-body" id="ownerBody"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn-sm-outline" id="btnOwnerSave">💾 Save Preview</button>
+        <button type="button" class="btn-wa" id="btnOwnerDownload" style="min-height:42px;font-size:13.5px;">⬇️ Download Ready index.html</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <!-- =====================================================================
+       SAFE JSON CONFIG EMBED (DEFAULT WHATSAPP IS EMPTY "")
+  ====================================================================== -->
+  <script id="kk-config" type="application/json">
+  {
+    "brandName": "Kukrukuk",
+    "tagline": "Gaon Ke Taaza Live Desi Murga, Anda Aur Chuze — Seedhe Farm Se",
+    "location": "",
+    "hours": "6:00 AM – 7:00 PM",
+    "whatsapp": "",
+    "defaultLang": "hinglish",
+    "liveTicker": "Subah ke 38 Fresh Desi Eggs & 12 Live Murga ready • Next batch booking open",
+    "heroCustomImg": "",
+    "galleryCustomImgs": {},
+    "products": [
+      { "id": "murga", "name": "Live Desi Murga", "sub": "Free-Range Rooster", "desc": "Active, grain-fed free-range live desi rooster.", "price": 450, "unit": "kg", "status": "available", "imgKey": "murga", "customImg": "" },
+      { "id": "murgi", "name": "Live Desi Murgi", "sub": "Adult Country Hen", "desc": "Healthy adult desi hen raised on natural farm feed.", "price": 420, "unit": "kg", "status": "available", "imgKey": "murgi", "customImg": "" },
+      { "id": "kadaknath", "name": "Live Kadaknath Special", "sub": "Pure Black Breed", "desc": "Glossy dark-feathered healthy live Kadaknath bird.", "price": 750, "unit": "kg", "status": "limited", "imgKey": "kadaknath", "customImg": "" },
+      { "id": "eggs", "name": "Fresh Desi Brown Eggs (Anda)", "sub": "Collected Daily", "desc": "Fresh organic brown country eggs from free-range hens.", "price": 12, "unit": "egg", "status": "available", "imgKey": "eggs", "customImg": "" },
+      { "id": "chicks", "name": "Healthy Desi Chicks (Chuze)", "sub": "Vaccinated Stock", "desc": "Strong, active desi chicks for home or farm rearing.", "price": 45, "unit": "chick", "status": "limited", "imgKey": "chicks", "customImg": "" },
+      { "id": "bulk", "name": "Bulk / Farm Live Bird Booking", "sub": "Wholesale Live Stock", "desc": "Custom live rate quotes for 5+ birds and farm orders.", "price": 0, "unit": "bulk", "status": "available", "imgKey": "flock", "customImg": "" }
+    ]
+  }
+  </script>
+
+  <script>
+    /* =====================================================================
+       1. INLINE SVG ARTWORKS (100% Offline-Ready)
+    ====================================================================== */
+    function toSvgUri(raw) {
+      return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(raw.replace(/\s+/g, " ").trim());
+    }
+
+    const SVG_ART = {
+      murga: toSvgUri(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+          <defs>
+            <linearGradient id="mSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#EA580C"/><stop offset="48%" stop-color="#FBBF24"/><stop offset="100%" stop-color="#FEF3C7"/>
+            </linearGradient>
+            <linearGradient id="mBody" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#B45309"/><stop offset="55%" stop-color="#9A3412"/><stop offset="100%" stop-color="#451A03"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="480" fill="url(#mSky)"/>
+          <circle cx="490" cy="115" r="78" fill="#FFFBEB" opacity="0.72"/>
+          <path d="M0 325 Q180 270 380 315 T640 295 L640 480 L0 480 Z" fill="#65A30D"/>
+          <path d="M0 355 Q240 325 460 350 T640 335 L640 480 L0 480 Z" fill="#15803D"/>
+          <ellipse cx="320" cy="410" rx="135" ry="18" fill="#052E16" opacity="0.4"/>
+          <path d="M248 258 C142 172, 114 78, 206 72 C158 118, 174 190, 264 246 Z" fill="#065F46"/>
+          <path d="M236 274 C112 218, 88 126, 172 108 C136 154, 158 218, 254 264 Z" fill="#0F766E"/>
+          <g stroke="#D97706" stroke-width="11" stroke-linecap="round">
+            <line x1="308" y1="338" x2="300" y2="406"/><line x1="348" y1="338" x2="358" y2="406"/>
+          </g>
+          <ellipse cx="316" cy="282" rx="92" ry="68" transform="rotate(-10 316 282)" fill="url(#mBody)"/>
+          <path d="M342 238 C352 172, 372 134, 402 132 C422 132, 430 168, 416 238 C402 276, 356 282, 342 238 Z" fill="#EA580C"/>
+          <path d="M372 136 C368 102, 390 90, 400 116 C408 86, 432 88, 432 118 C446 98, 462 112, 448 138 Z" fill="#DC2626"/>
+          <polygon points="426,140 462,150 426,162" fill="#F59E0B"/>
+          <circle cx="412" cy="140" r="7.5" fill="#FEF08A"/><circle cx="414" cy="140" r="3.8" fill="#291C12"/>
+        </svg>
+      `),
+      murgi: toSvgUri(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+          <defs>
+            <linearGradient id="hnSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FDE68A"/><stop offset="100%" stop-color="#E7E5E4"/>
+            </linearGradient>
+            <linearGradient id="hnBody" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#B45309"/><stop offset="100%" stop-color="#451A03"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="480" fill="url(#hnSky)"/>
+          <circle cx="515" cy="95" r="52" fill="#FACC15" opacity="0.78"/>
+          <path d="M0 320 Q240 285 480 320 T640 305 L640 480 L0 480 Z" fill="#4D7C0F"/>
+          <rect x="0" y="345" width="640" height="135" fill="#3F6212"/>
+          <ellipse cx="315" cy="402" rx="125" ry="17" fill="#1A2E05" opacity="0.45"/>
+          <g stroke="#D97706" stroke-width="10" stroke-linecap="round">
+            <line x1="294" y1="332" x2="288" y2="396"/><line x1="336" y1="332" x2="342" y2="396"/>
+          </g>
+          <path d="M236 270 C172 226, 174 176, 226 186 C216 220, 232 244, 264 258 Z" fill="#78350F"/>
+          <ellipse cx="312" cy="286" rx="98" ry="72" fill="url(#hnBody)"/>
+          <g fill="#FEF3C7" opacity="0.65">
+            <circle cx="282" cy="286" r="5"/><circle cx="306" cy="276" r="5"/><circle cx="330" cy="288" r="5"/>
+            <circle cx="298" cy="306" r="5"/><circle cx="324" cy="310" r="5"/><circle cx="348" cy="298" r="5"/>
+          </g>
+          <path d="M354 252 C366 196, 386 168, 412 170 C432 172, 438 208, 420 260 Z" fill="#C2410C"/>
+          <path d="M390 172 C392 152, 408 150, 412 166 C420 152, 434 156, 428 174 Z" fill="#DC2626"/>
+          <polygon points="430,186 456,194 428,204" fill="#F59E0B"/>
+          <circle cx="416" cy="186" r="6.5" fill="#FDE047"/><circle cx="418" cy="186" r="3.2" fill="#291C12"/>
+        </svg>
+      `),
+      kadaknath: toSvgUri(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+          <defs>
+            <radialGradient id="kBg" cx="50%" cy="46%" r="60%">
+              <stop offset="0%" stop-color="#881337"/><stop offset="65%" stop-color="#4C0519"/><stop offset="100%" stop-color="#09090B"/>
+            </radialGradient>
+            <linearGradient id="kTail" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0F766E"/><stop offset="55%" stop-color="#581C87"/><stop offset="100%" stop-color="#09090B"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="480" fill="url(#kBg)"/>
+          <circle cx="320" cy="240" r="175" fill="none" stroke="#F59E0B" stroke-width="4" opacity="0.55"/>
+          <ellipse cx="320" cy="408" rx="130" ry="16" fill="#000" opacity="0.5"/>
+          <path d="M250 256 C154 176, 134 94, 218 82 C174 126, 188 192, 266 244 Z" fill="url(#kTail)"/>
+          <g stroke="#27272A" stroke-width="11" stroke-linecap="round">
+            <line x1="308" y1="334" x2="302" y2="404"/><line x1="348" y1="334" x2="358" y2="404"/>
+          </g>
+          <ellipse cx="318" cy="280" rx="90" ry="66" transform="rotate(-10 318 280)" fill="#18181B" stroke="#F59E0B" stroke-width="2.5"/>
+          <path d="M342 238 C354 174, 372 138, 402 136 C424 136, 430 172, 416 238 C402 276, 356 282, 342 238 Z" fill="#18181B" stroke="#A855F7" stroke-width="2"/>
+          <path d="M374 140 C370 108, 392 94, 402 120 C410 90, 434 92, 434 122 C448 102, 462 116, 450 142 Z" fill="#4C1D95"/>
+          <polygon points="426,144 460,152 426,164" fill="#52525B"/>
+          <circle cx="412" cy="144" r="7" fill="#FACC15"/><circle cx="414" cy="144" r="3.2" fill="#09090B"/>
+        </svg>
+      `),
+      eggs: toSvgUri(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+          <defs>
+            <linearGradient id="eBg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FEF3C7"/><stop offset="100%" stop-color="#D97706"/>
+            </linearGradient>
+            <radialGradient id="eggR" cx="35%" cy="30%" r="70%">
+              <stop offset="0%" stop-color="#FED7AA"/><stop offset="55%" stop-color="#C2410C"/><stop offset="100%" stop-color="#7C2D12"/>
+            </radialGradient>
+          </defs>
+          <rect width="640" height="480" fill="url(#eBg)"/>
+          <ellipse cx="320" cy="414" rx="205" ry="26" fill="#451A03" opacity="0.28"/>
+          <g stroke="#FBBF24" stroke-width="6" stroke-linecap="round">
+            <line x1="120" y1="242" x2="520" y2="232"/><line x1="138" y1="230" x2="498" y2="250"/>
+          </g>
+          <g>
+            <ellipse cx="235" cy="212" rx="44" ry="58" transform="rotate(-14 235 212)" fill="url(#eggR)"/>
+            <ellipse cx="320" cy="192" rx="46" ry="62" fill="url(#eggR)"/>
+            <ellipse cx="405" cy="212" rx="44" ry="58" transform="rotate(14 405 212)" fill="url(#eggR)"/>
+            <ellipse cx="190" cy="242" rx="42" ry="54" transform="rotate(-24 190 242)" fill="url(#eggR)"/>
+            <ellipse cx="278" cy="238" rx="44" ry="58" transform="rotate(-5 278 238)" fill="url(#eggR)"/>
+            <ellipse cx="364" cy="238" rx="44" ry="58" transform="rotate(6 364 238)" fill="url(#eggR)"/>
+            <ellipse cx="450" cy="242" rx="42" ry="54" transform="rotate(24 450 242)" fill="url(#eggR)"/>
+          </g>
+          <path d="M116 250 L524 250 L468 402 Q320 426 172 402 Z" fill="#92400E"/>
+          <g stroke="#F59E0B" stroke-width="4" opacity="0.55">
+            <line x1="134" y1="290" x2="506" y2="290"/><line x1="150" y1="330" x2="490" y2="330"/><line x1="166" y1="370" x2="474" y2="370"/>
+          </g>
+          <rect x="104" y="236" width="432" height="26" rx="13" fill="#D97706" stroke="#FDE68A" stroke-width="2"/>
+        </svg>
+      `),
+      chicks: toSvgUri(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+          <defs>
+            <linearGradient id="cSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#FEF08A"/><stop offset="100%" stop-color="#FB923C"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="480" fill="url(#cSky)"/>
+          <path d="M0 315 Q320 250 640 315 L640 480 L0 480 Z" fill="#4D7C0F"/>
+          <ellipse cx="320" cy="362" rx="235" ry="74" fill="#78350F"/>
+          <ellipse cx="320" cy="348" rx="210" ry="52" fill="#D97706"/>
+          <g>
+            <circle cx="230" cy="300" r="48" fill="#FACC15"/><circle cx="262" cy="258" r="34" fill="#FDE047"/>
+            <polygon points="292,254 314,262 292,270" fill="#EA580C"/><circle cx="274" cy="254" r="4.2" fill="#291C12"/>
+          </g>
+          <g>
+            <circle cx="410" cy="308" r="44" fill="#F59E0B"/><circle cx="378" cy="270" r="30" fill="#FBBF24"/>
+            <polygon points="350,266 330,274 350,282" fill="#EA580C"/><circle cx="366" cy="266" r="4" fill="#291C12"/>
+          </g>
+          <g>
+            <circle cx="320" cy="326" r="40" fill="#FDE047"/><circle cx="320" cy="288" r="28" fill="#FEF08A"/>
+            <polygon points="344,286 362,292 344,298" fill="#EA580C"/><circle cx="332" cy="284" r="3.6" fill="#291C12"/>
+          </g>
+        </svg>
+      `),
+      flock: toSvgUri(`
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+          <defs>
+            <linearGradient id="fSky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#F59E0B"/><stop offset="50%" stop-color="#FED7AA"/><stop offset="100%" stop-color="#FEF3C7"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="480" fill="url(#fSky)"/>
+          <circle cx="515" cy="95" r="56" fill="#FFFBEB" opacity="0.8"/>
+          <path d="M0 280 Q180 220 360 265 T640 245 L640 480 L0 480 Z" fill="#84CC16"/>
+          <path d="M0 325 Q260 295 640 330 L640 480 L0 480 Z" fill="#15803D"/>
+          <g transform="translate(80, 165) scale(0.6)">
+            <ellipse cx="200" cy="280" rx="75" ry="52" fill="#9A3412"/>
+            <path d="M240 250 C255 190, 275 170, 295 175 C308 180, 305 220, 285 260 Z" fill="#EA580C"/>
+            <polygon points="302,182 325,188 302,196" fill="#F59E0B"/>
+            <line x1="185" y1="325" x2="180" y2="375" stroke="#D97706" stroke-width="10"/>
+            <line x1="220" y1="325" x2="225" y2="375" stroke="#D97706" stroke-width="10"/>
+          </g>
+          <g transform="translate(240, 185) scale(0.54)">
+            <ellipse cx="200" cy="280" rx="78" ry="55" fill="#B45309"/>
+            <polygon points="306,204 328,210 306,218" fill="#F59E0B"/>
+            <line x1="185" y1="325" x2="182" y2="375" stroke="#D97706" stroke-width="10"/>
+            <line x1="220" y1="325" x2="224" y2="375" stroke="#D97706" stroke-width="10"/>
+          </g>
+          <g transform="translate(380, 175) scale(0.58)">
+            <ellipse cx="200" cy="280" rx="72" ry="50" fill="#18181B" stroke="#F59E0B" stroke-width="3"/>
+            <polygon points="298,190 322,196 298,204" fill="#52525B"/>
+            <line x1="185" y1="325" x2="180" y2="375" stroke="#27272A" stroke-width="10"/>
+            <line x1="220" y1="325" x2="225" y2="375" stroke="#27272A" stroke-width="10"/>
+          </g>
+        </svg>
+      `)
+    };
+
+    /* =====================================================================
+       2. WEB AUDIO SYNTHESIZED ROOSTER CROW & CHICK CHIRP
+    ====================================================================== */
+    let soundEnabled = true;
+    let audioCtx = null;
+
+    function playFarmSound(type) {
+      if (!soundEnabled) return;
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+
+        if (type === "murga") {
+          osc.type = "sawtooth";
+          osc.frequency.setValueAtTime(340, now);
+          osc.frequency.exponentialRampToValueAtTime(520, now + 0.12);
+          osc.frequency.exponentialRampToValueAtTime(380, now + 0.24);
+          osc.frequency.exponentialRampToValueAtTime(640, now + 0.38);
+          osc.frequency.exponentialRampToValueAtTime(490, now + 0.78);
+
+          gain.gain.setValueAtTime(0.001, now);
+          gain.gain.exponentialRampToValueAtTime(0.11, now + 0.06);
+          gain.gain.exponentialRampToValueAtTime(0.04, now + 0.26);
+          gain.gain.exponentialRampToValueAtTime(0.13, now + 0.40);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.82);
+
+          osc.start(now);
+          osc.stop(now + 0.84);
+        } else if (type === "murgi") {
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(290, now);
+          osc.frequency.exponentialRampToValueAtTime(190, now + 0.12);
+          osc.frequency.setValueAtTime(320, now + 0.18);
+          osc.frequency.exponentialRampToValueAtTime(200, now + 0.32);
+
+          gain.gain.setValueAtTime(0.001, now);
+          gain.gain.exponentialRampToValueAtTime(0.12, now + 0.03);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.14);
+          gain.gain.exponentialRampToValueAtTime(0.12, now + 0.20);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.34);
+
+          osc.start(now);
+          osc.stop(now + 0.36);
+        } else if (type === "gold") {
+          [523.25, 659.25, 783.99, 1046.5].forEach((freq, i) => {
+            const o = audioCtx.createOscillator();
+            const g = audioCtx.createGain();
+            o.type = "triangle";
+            o.frequency.setValueAtTime(freq, now + i * 0.055);
+            o.connect(g);
+            g.connect(audioCtx.destination);
+            g.gain.setValueAtTime(0.001, now + i * 0.055);
+            g.gain.exponentialRampToValueAtTime(0.09, now + i * 0.055 + 0.02);
+            g.gain.exponentialRampToValueAtTime(0.001, now + i * 0.055 + 0.28);
+            o.start(now + i * 0.055);
+            o.stop(now + i * 0.055 + 0.30);
+          });
+        } else if (type === "thud") {
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(140, now);
+          osc.frequency.exponentialRampToValueAtTime(48, now + 0.18);
+          gain.gain.setValueAtTime(0.16, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.20);
+          osc.start(now);
+          osc.stop(now + 0.22);
+        } else {
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(1450, now);
+          osc.frequency.exponentialRampToValueAtTime(2150, now + 0.09);
+          osc.frequency.setValueAtTime(1550, now + 0.15);
+          osc.frequency.exponentialRampToValueAtTime(2250, now + 0.24);
+
+          gain.gain.setValueAtTime(0.001, now);
+          gain.gain.exponentialRampToValueAtTime(0.09, now + 0.02);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.11);
+          gain.gain.exponentialRampToValueAtTime(0.09, now + 0.17);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.26);
+
+          osc.start(now);
+          osc.stop(now + 0.28);
+        }
+      } catch (e) {}
+    }
+
+    /* =====================================================================
+       3. FULL TRANSLATIONS — HINGLISH (DEFAULT), ENGLISH, ODIA
+    ====================================================================== */
+    const I18N = {
+      hinglish: {
+        sub: "Live Desi Farm",
+        hdrOrder: "Order",
+        liveBadge: "LIVE FARM UPDATE",
+        tapHint: "👆 Tap Murga / Chuze!",
+        soundOn: "Sound ON",
+        soundOff: "Muted",
+        birdCalls: { murga: "Kukru-ku! 🐓", murgi: "Cluck-cluck! 🐔", chick: "Cheep-cheep! 🐣" },
+        heroPill: "100% Free-Range • Live Farm Only",
+        heroHeadline: "Kukrukuk — Gaon Ke Taaza Live Desi Murga, Anda Aur Chuze",
+        heroSubtitle: "Khule mein pale swasth desi birds, rozana taaze brown ande aur vaccinated chuze — seedhe farm se.",
+        chips: ["🌿 100% Free-Range", "🐓 Healthy & Active Birds", "⚖️ Live Weighing"],
+        heroWa: "Order on WhatsApp",
+        heroRates: "Rate List ↓",
+        heroGameBtn: "🎮 Play Game",
+        heroNote: "*Illustrative live farm rates — Owner kabhi bhi update kar sakte hain.",
+        heroFloat: "Live Healthy Birds",
+        ratesKicker: "Seedhe Farm Se",
+        ratesTitle: "Live Rate List",
+        ratesTag: "Live Birds, Eggs & Chicks Only",
+        status: { available: "Available", limited: "Limited", out_of_stock: "Out of Stock" },
+        btnPick: "Select to Order",
+        btnEnquire: "Enquire",
+        customQuote: "Custom Bulk",
+        comboKicker: "Fast 1-Tap Booking",
+        comboTitle: "Farm Combos — Extra Bachat",
+        comboTag: "Most Ordered Packs",
+        comboBtn: "Book Combo on WhatsApp",
+        combos: [
+          { badge: "Sunday Family Pack", title: "1.5 kg Live Desi Murga + 6 Brown Eggs", items: "1 active grain-fed live rooster (~1.5 kg) + 6 fresh morning desi brown eggs.", price: "₹735", save: "Top Seller", prodId: "murga", qty: 1.5, extraNote: "Combo: + 6 Fresh Brown Eggs" },
+          { badge: "Desi Protein Pack", title: "30 Fresh Desi Brown Eggs (Full Tray)", items: "Daily collected organic country brown eggs packed safely for home.", price: "₹360", save: "Fresh Morning Stock", prodId: "eggs", qty: 30, extraNote: "Combo: 30 Brown Eggs Full Tray" },
+          { badge: "Starter Brooding Pack", title: "10 Vaccinated Desi Chicks (Chuze)", items: "10 strong, active & vaccinated desi chicks ready for home or farm rearing.", price: "₹450", save: "Batch Booking", prodId: "chicks", qty: 10, extraNote: "Combo: 10 Vaccinated Desi Chicks" }
+        ],
+        gameKicker: "Play & Win Farm Bonus",
+        gameTitle: "Kukrukuk Game Station — Desi Egg Catcher",
+        gameTag: "50+ Points = KUKRU10 Bonus!",
+        gameScore: "Score",
+        gameBest: "Best",
+        gameOverlayTitle: "Desi Egg Catcher 🧺",
+        gameOverlayDesc: "Basket ko left/right ghumao — taaze brown ande (+10) aur golden ande (+25) pakdo. Mud stone se bacho!",
+        gameOverTitle: "Game Over!",
+        gameWinTitle: "Waah! Bonus Unlock Ho Gaya!",
+        gameRewardText: "🎉 Badhai! 50+ points jeete! WhatsApp par bonus code KUKRU10 claim karein:",
+        gameClaimBtn: "Claim Bonus on WhatsApp",
+        gameStart: "Start Playing",
+        gameAgain: "Play Again",
+        gameCrowBtn: "Kukru-ku!",
+        legBrown: "🥚 Brown Egg: +10",
+        legGold: "✨ Golden Egg: +25",
+        legMud: "🪨 Mud Stone: -1 Life",
+        orderKicker: "Direct Farm Booking",
+        orderTitle: "WhatsApp Order Calculator",
+        orderTag: "Honest Live Weighing",
+        step1: "1. Item Chunein",
+        step2: "2. Quantity / Unit Chunein",
+        step3: "3. Handover Mode",
+        modes: ["Farm Pickup", "Local Delivery"],
+        namePh: "Aapka Naam (Optional)",
+        notePh: "Landmark / Note / Preferred Time",
+        totalSub: "Estimated Total (Final on Live Weighing)",
+        sendWa: "Send Order on WhatsApp",
+        copyMsg: "Copy Order Message",
+        copied: "Order message copy ho gaya!",
+        stepHelp: { kg: "Live weighing pickup/delivery par hoga.", egg: "Fresh daily brown eggs.", chick: "Vaccinated desi chuze.", bulk: "Live bird count ke hisaab se quote." },
+        waBody: (brand, item, qty, est, mode, name, note) =>
+          `Namaste ${brand}!\nMujhe ${qty} ${item} chahiye.\nEstimated Total: ${est}\nMode: ${mode}${name ? `\nNaam: ${name}` : ""}${note ? `\nNote/Landmark: ${note}` : ""}\nKripya confirm live rate aur availability batayein.`,
+        whyKicker: "Farm Promise",
+        whyTitle: "Why Kukrukuk",
+        trust: [
+          { icon: "🌾", title: "Free-Range Grain Fed", desc: "Khule gaon mein natural dana khate hue swasth birds." },
+          { icon: "🐓", title: "Active & Healthy Stock", desc: "Sirf tandurust aur active live murga, murgi aur chuze." },
+          { icon: "⚖️", title: "Honest Live Weighing", desc: "Aapke saamne zinda bird ka sahi weight aur clear rate." },
+          { icon: "🥚", title: "Fresh Daily Eggs", desc: "Rozana subah collect kiye gaye organic desi brown ande." }
+        ],
+        revKicker: "Gaon & Town Bharosa",
+        revTitle: "Local Customer Reviews",
+        revTag: "4.9★ Happy Buyers",
+        reviews: [
+          { text: "Subah-subah bilkul active desi murga aur taaze brown ande mile. Saamne live weight karke sahi rate lagaya.", author: "Ramesh Mohanty", loc: "Baripada Town" },
+          { text: "Maine 20 desi chuze liye the, sabhi healthy aur vaccinated hain. WhatsApp par turant reply milta hai.", author: "Sujata Behera", loc: "Betnoti Road" },
+          { text: "Kadaknath aur desi murgi dono ka stock bahut badhiya hai. Seedhe farm se lene par bharosa rehta hai.", author: "Prakash Das", loc: "Takatpur" }
+        ],
+        galKicker: "Our Village Farm",
+        galTitle: "Farm Photo Gallery",
+        galHint: "Tap Photo to Zoom",
+        galCaps: ["Free-Range Desi Murga", "Live Adult Desi Murgi", "Live Kadaknath Special", "Fresh Desi Brown Eggs", "Healthy Desi Chicks", "Morning Village Farm Flock"],
+        faqKicker: "Sawal Jawab",
+        faqTitle: "Frequently Asked Questions",
+        faqs: [
+          { q: "Kya Kukrukuk par sirf live (zinda) birds milte hain?", a: "Haan, Kukrukuk sirf live desi birds (murga, murgi, kadaknath), fresh desi brown eggs aur healthy chicks hi bechta hai." },
+          { q: "Desi ande kitne taaze hote hain?", a: "Sabhi brown eggs rozana subah farm se collect kiye jate hain taaki aapko bilkul taaze organic ande milein." },
+          { q: "Chicks (chuze) ke liye pre-booking karni hoti hai kya?", a: "Haan, vaccinated desi chicks batch ke hisaab se milte hain, isliye advance WhatsApp booking best rehti hai." },
+          { q: "Live weighing pickup par kaise hoti hai?", a: "Farm pickup ya local delivery par aapke saamne zinda bird ka sahi weight karke final price bataya jata hai." },
+          { q: "Local delivery ka timing kya rehta hai?", a: "Subah aur shaam farm timing ke andar local delivery slot WhatsApp par confirm kiya jata hai." }
+        ],
+        shareTitle: "Doston Ko Bhejein (Share Farm Link)",
+        shareSub: "Scan QR ya WhatsApp par family & neighbors ko seedha share karein.",
+        shareBtn: "Share Shop Link on WhatsApp",
+        shareMsg: (brand) => `🐓 *${brand} — Free-Range Live Desi Poultry Farm*\nTaaza live desi murga, murgi, kadaknath, brown ande aur vaccinated chuze seedhe farm se order karein!\nRate list aur WhatsApp booking ke liye dekhein:`,
+        noNumDesc: "Owner ne abhi tak apna 10-digit WhatsApp number add nahi kiya hai. Aap neeche se apna message copy kar sakte hain — ya agar aap owner hain toh Owner Settings mein jakar apna number add karein.",
+        mobCalc: "Order Calculator",
+        ftrLinks: { rates: "Rate List", combos: "Farm Combos", game: "Game Station", order: "Order Calculator", gal: "Gallery", faq: "FAQ" }
+      },
+      en: {
+        sub: "Live Desi Farm",
+        hdrOrder: "Order",
+        liveBadge: "LIVE FARM UPDATE",
+        tapHint: "👆 Tap Rooster / Chicks!",
+        soundOn: "Sound ON",
+        soundOff: "Muted",
+        birdCalls: { murga: "Kukru-ku! 🐓", murgi: "Cluck! 🐔", chick: "Cheep-cheep! 🐣" },
+        heroPill: "100% Free-Range • Live Farm Only",
+        heroHeadline: "Kukrukuk — Fresh Village Live Desi Roosters, Eggs & Chicks",
+        heroSubtitle: "Naturally raised free-range live birds, daily brown eggs, and vaccinated chicks directly from our farm.",
+        chips: ["🌿 100% Free-Range", "🐓 Healthy & Active Birds", "⚖️ Live Weighing"],
+        heroWa: "Order on WhatsApp",
+        heroRates: "Rate List ↓",
+        heroGameBtn: "🎮 Play Game",
+        heroNote: "*Illustrative live farm rates — editable anytime by the owner.",
+        heroFloat: "Live Healthy Birds",
+        ratesKicker: "Direct From Farm",
+        ratesTitle: "Live Rate List",
+        ratesTag: "Live Birds, Eggs & Chicks Only",
+        status: { available: "Available", limited: "Limited", out_of_stock: "Out of Stock" },
+        btnPick: "Select to Order",
+        btnEnquire: "Enquire",
+        customQuote: "Custom Bulk",
+        comboKicker: "Fast 1-Tap Booking",
+        comboTitle: "Farm Combos — Extra Savings",
+        comboTag: "Most Ordered Packs",
+        comboBtn: "Book Combo on WhatsApp",
+        combos: [
+          { badge: "Sunday Family Pack", title: "1.5 kg Live Desi Murga + 6 Brown Eggs", items: "1 active grain-fed live rooster (~1.5 kg) + 6 fresh morning desi brown eggs.", price: "₹735", save: "Top Seller", prodId: "murga", qty: 1.5, extraNote: "Combo: + 6 Fresh Brown Eggs" },
+          { badge: "Desi Protein Pack", title: "30 Fresh Desi Brown Eggs (Full Tray)", items: "Daily collected organic country brown eggs packed safely for home.", price: "₹360", save: "Fresh Morning Stock", prodId: "eggs", qty: 30, extraNote: "Combo: 30 Brown Eggs Full Tray" },
+          { badge: "Starter Brooding Pack", title: "10 Vaccinated Desi Chicks (Chuze)", items: "10 strong, active & vaccinated desi chicks ready for home or farm rearing.", price: "₹450", save: "Batch Booking", prodId: "chicks", qty: 10, extraNote: "Combo: 10 Vaccinated Desi Chicks" }
+        ],
+        gameKicker: "Play & Win Farm Bonus",
+        gameTitle: "Kukrukuk Game Station — Desi Egg Catcher",
+        gameTag: "50+ Points = KUKRU10 Bonus!",
+        gameScore: "Score",
+        gameBest: "Best",
+        gameOverlayTitle: "Desi Egg Catcher 🧺",
+        gameOverlayDesc: "Move the woven bamboo basket to catch fresh brown eggs (+10) & golden eggs (+25). Dodge mud stones!",
+        gameOverTitle: "Game Over!",
+        gameWinTitle: "You Unlocked a Farm Bonus!",
+        gameRewardText: "🎉 Great score (50+)! Claim bonus code KUKRU10 inside your WhatsApp order:",
+        gameClaimBtn: "Claim Bonus on WhatsApp",
+        gameStart: "Start Playing",
+        gameAgain: "Play Again",
+        gameCrowBtn: "Kukru-ku!",
+        legBrown: "🥚 Brown Egg: +10",
+        legGold: "✨ Golden Egg: +25",
+        legMud: "🪨 Mud Stone: -1 Life",
+        orderKicker: "Direct Farm Booking",
+        orderTitle: "WhatsApp Order Calculator",
+        orderTag: "Honest Live Weighing",
+        step1: "1. Choose Item",
+        step2: "2. Choose Quantity / Unit",
+        step3: "3. Handover Mode",
+        modes: ["Farm Pickup", "Local Delivery"],
+        namePh: "Your Name (Optional)",
+        notePh: "Landmark / Note / Preferred Time",
+        totalSub: "Estimated Total (Final on Live Weighing)",
+        sendWa: "Send Order on WhatsApp",
+        copyMsg: "Copy Order Message",
+        copied: "Order message copied!",
+        stepHelp: { kg: "Live weighing done at pickup/delivery.", egg: "Fresh daily brown desi eggs.", chick: "Vaccinated healthy desi chicks.", bulk: "Quote based on live bird count." },
+        waBody: (brand, item, qty, est, mode, name, note) =>
+          `Namaste ${brand}!\nI would like to order ${qty} of ${item}.\nEstimated Total: ${est}\nMode: ${mode}${name ? `\nName: ${name}` : ""}${note ? `\nNote/Landmark: ${note}` : ""}\nPlease confirm live rate and availability.`,
+        whyKicker: "Farm Promise",
+        whyTitle: "Why Kukrukuk",
+        trust: [
+          { icon: "🌾", title: "Free-Range Grain Fed", desc: "Naturally raised birds foraging freely on grain." },
+          { icon: "🐓", title: "Active & Healthy Stock", desc: "Strictly healthy, active live birds and chicks." },
+          { icon: "⚖️", title: "Honest Live Weighing", desc: "Transparent live weight directly in front of you." },
+          { icon: "🥚", title: "Fresh Daily Eggs", desc: "Brown desi eggs collected fresh every morning." }
+        ],
+        revKicker: "Local Community Trust",
+        revTitle: "Local Customer Reviews",
+        revTag: "4.9★ Happy Buyers",
+        reviews: [
+          { text: "Got active grain-fed desi murga and fresh morning brown eggs. Honest live weighing right in front of me.", author: "Ramesh Mohanty", loc: "Baripada Town" },
+          { text: "Ordered 20 vaccinated desi chicks—every single chick is healthy and active. Quick WhatsApp confirmation.", author: "Sujata Behera", loc: "Betnoti Road" },
+          { text: "Authentic Kadaknath and country hens directly from the village farm. Very transparent pricing.", author: "Prakash Das", loc: "Takatpur" }
+        ],
+        galKicker: "Our Village Farm",
+        galTitle: "Farm Photo Gallery",
+        galHint: "Tap Photo to Zoom",
+        galCaps: ["Free-Range Desi Murga", "Live Adult Desi Murgi", "Live Kadaknath Special", "Fresh Desi Brown Eggs", "Healthy Desi Chicks", "Morning Village Farm Flock"],
+        faqKicker: "Questions & Answers",
+        faqTitle: "Frequently Asked Questions",
+        faqs: [
+          { q: "Does Kukrukuk sell live birds only?", a: "Yes, Kukrukuk strictly sells live desi birds, fresh desi brown eggs, and healthy chicks." },
+          { q: "How fresh are the brown eggs?", a: "All brown eggs are collected fresh every morning from our free-range hens." },
+          { q: "Is pre-booking required for desi chicks?", a: "Yes, vaccinated desi chicks are available in batches, so pre-booking via WhatsApp is recommended." },
+          { q: "How does live weighing work at pickup?", a: "Each bird is weighed live in front of you at farm pickup or local delivery to confirm the final price." },
+          { q: "When is local delivery available?", a: "Morning and evening local delivery slots are confirmed on WhatsApp within farm opening hours." }
+        ],
+        shareTitle: "Share With Friends & Neighbors",
+        shareSub: "Scan the QR code or forward our live rate list directly on WhatsApp.",
+        shareBtn: "Share Shop Link on WhatsApp",
+        shareMsg: (brand) => `🐓 *${brand} — Free-Range Live Desi Poultry Farm*\nOrder healthy live desi murga, murgi, kadaknath, fresh brown eggs & vaccinated chicks directly from the farm!\nCheck live rates & book on WhatsApp:`,
+        noNumDesc: "The farm owner has not added their 10-digit WhatsApp number yet. Copy your order message below — or open Owner Settings to add your number.",
+        mobCalc: "Order Calculator",
+        ftrLinks: { rates: "Rate List", combos: "Farm Combos", game: "Game Station", order: "Order Calculator", gal: "Gallery", faq: "FAQ" }
+      },
+      or: {
+        sub: "ଜୀବନ୍ତ ଦେଶୀ ଫାର୍ମ",
+        hdrOrder: "ଅର୍ଡର",
+        liveBadge: "ଲାଇଭ୍ ଫାର୍ମ ଅପଡେଟ୍",
+        tapHint: "👆 ମୁର୍ଗା / ଚିଆଁକୁ ଛୁଅନ୍ତୁ!",
+        soundOn: "ସାଉଣ୍ଡ ON",
+        soundOff: "ମ୍ୟୁଟ୍",
+        birdCalls: { murga: "କୁକୁରୁ-କୁ! 🐓", murgi: "କୁକ୍-କୁକ୍! 🐔", chick: "ଚିଁ-ଚିଁ! 🐣" },
+        heroPill: "୧୦୦% ଫ୍ରି-ରେଞ୍ଜ • କେବଳ ଜୀବନ୍ତ ଫାର୍ମ",
+        heroHeadline: "Kukrukuk — ଗାଁର ତାଜା ଜୀବନ୍ତ ଦେଶୀ ମୁର୍ଗା, ଅଣ୍ଡା ଓ ଚିଆଁ",
+        heroSubtitle: "ଖୋଲା ପରିବେଶରେ ବଢ଼ିଥିବା ସୁସ୍ଥ ଜୀବନ୍ତ ଦେଶୀ ପକ୍ଷୀ, ତାଜା ବ୍ରାଉନ୍ ଅଣ୍ଡା ଓ ଟିକା ଦିଆ ଚିଆଁ।",
+        chips: ["🌿 ୧୦୦% ଫ୍ରି-ରେଞ୍ଜ", "🐓 ସୁସ୍ଥ ଓ ଚଞ୍ଚଳ ପକ୍ଷୀ", "⚖️ ଜୀବନ୍ତ ଓଜନ"],
+        heroWa: "WhatsApp ରେ ଅର୍ଡର",
+        heroRates: "ରେଟ୍ ତାଲିକା ↓",
+        heroGameBtn: "🎮 ଗେମ୍ ଖେଳନ୍ତୁ",
+        heroNote: "*ଆନୁମାନିକ ଜୀବନ୍ତ ଫାର୍ମ ଦାମ୍ — ମାଲିକ ଯେକୌଣସି ସମୟରେ ବଦଳାଇ ପାରିବେ।",
+        heroFloat: "ସୁସ୍ଥ ଜୀବନ୍ତ ପକ୍ଷୀ",
+        ratesKicker: "ସିଧା ଫାର୍ମରୁ",
+        ratesTitle: "ଜୀବନ୍ତ ରେଟ୍ ତାଲିକା",
+        ratesTag: "କେବଳ ଜୀବନ୍ତ ପକ୍ଷୀ, ଅଣ୍ଡା ଓ ଚିଆଁ",
+        status: { available: "Available", limited: "Limited", out_of_stock: "Out of Stock" },
+        btnPick: "ବାଛନ୍ତୁ",
+        btnEnquire: "ପଚାରନ୍ତୁ",
+        customQuote: "Custom Bulk",
+        comboKicker: "ଶୀଘ୍ର ୧-ଟ୍ୟାପ୍ ବୁକିଂ",
+        comboTitle: "ଫାର୍ମ କମ୍ବୋ — ଅଧିକ ସଞ୍ଚୟ",
+        comboTag: "ସବୁଠାରୁ ବେଶୀ ଅର୍ଡର",
+        comboBtn: "WhatsApp ରେ କମ୍ବୋ ବୁକ୍ କରନ୍ତୁ",
+        combos: [
+          { badge: "ସଣ୍ଡେ ଫ୍ୟାମିଲି ପ୍ୟାକ୍", title: "୧.୫ କେଜି ଜୀବନ୍ତ ଦେଶୀ ମୁର୍ଗା + ୬ ବ୍ରାଉନ୍ ଅଣ୍ଡା", items: "୧ଟି ସୁସ୍ଥ ଜୀବନ୍ତ ଦେଶୀ ମୁର୍ଗା (~୧.୫ କେଜି) + ୬ଟି ସକାଳର ତାଜା ଦେଶୀ ଅଣ୍ଡା।", price: "₹735", save: "ବେଷ୍ଟ ସେଲର୍", prodId: "murga", qty: 1.5, extraNote: "Combo: + 6 Fresh Brown Eggs" },
+          { badge: "ଦେଶୀ ପ୍ରୋଟିନ୍ ପ୍ୟାକ୍", title: "୩୦ଟି ତାଜା ଦେଶୀ ବ୍ରାଉନ୍ ଅଣ୍ଡା (ଫୁଲ୍ ଟ୍ରେ)", items: "ପ୍ରତିଦିନ ସକାଳେ ସଂଗ୍ରହ କରାଯାଇଥିବା ଅର୍ଗାନିକ୍ ଦେଶୀ ବ୍ରାଉନ୍ ଅଣ୍ଡା।", price: "₹360", save: "ତାଜା ସକାଳ ଷ୍ଟକ୍", prodId: "eggs", qty: 30, extraNote: "Combo: 30 Brown Eggs Full Tray" },
+          { badge: "ଷ୍ଟାର୍ଟର୍ ଫାର୍ମ ପ୍ୟାକ୍", title: "୧୦ଟି ଟିକା ଦିଆ ଦେଶୀ ଚିଆଁ", items: "ଘର କିମ୍ବା ଫାର୍ମ ପାଳନ ପାଇଁ ୧୦ଟି ସୁସ୍ଥ ଓ ଚଞ୍ଚଳ ଟିକା ଦିଆ ଦେଶୀ ଚିଆଁ।", price: "₹450", save: "ବ୍ୟାଚ୍ ବୁକିଂ", prodId: "chicks", qty: 10, extraNote: "Combo: 10 Vaccinated Desi Chicks" }
+        ],
+        gameKicker: "ଖେଳନ୍ତୁ ଓ ବୋନସ୍ ଜିତନ୍ତୁ",
+        gameTitle: "Kukrukuk ଗେମ୍ ଷ୍ଟେସନ୍ — ଦେଶୀ ଅଣ୍ଡା କ୍ୟାଚର୍",
+        gameTag: "50+ ପଏଣ୍ଟ = KUKRU10 ବୋନସ୍!",
+        gameScore: "ସ୍କୋର୍",
+        gameBest: "ବେଷ୍ଟ",
+        gameOverlayTitle: "ଦେଶୀ ଅଣ୍ଡା କ୍ୟାଚର୍ 🧺",
+        gameOverlayDesc: "ବାଉଁଶ ଝୁଡ଼ିକୁ ଡାହାଣ-ବାମ କରନ୍ତୁ — ତାଜା ବ୍ରାଉନ୍ ଅଣ୍ଡା (+10) ଓ ସୁନେଲି ଅଣ୍ଡା (+25) ଧରନ୍ତୁ। ପଥରରୁ ବଞ୍ଚନ୍ତୁ!",
+        gameOverTitle: "ଗେମ୍ ସମାପ୍ତ!",
+        gameWinTitle: "ବୋନସ୍ ଅନ୍‌ଲକ୍ ହେଲା!",
+        gameRewardText: "🎉 ଶାବାସ୍! 50+ ପଏଣ୍ଟ ଜିତିଲେ! WhatsApp ରେ KUKRU10 ବୋନସ୍ କ୍ଲେମ୍ କରନ୍ତୁ:",
+        gameClaimBtn: "WhatsApp ରେ ବୋନସ୍ ନିଅନ୍ତୁ",
+        gameStart: "ଖେଳ ଆରମ୍ଭ",
+        gameAgain: "ପୁଣି ଖେଳନ୍ତୁ",
+        gameCrowBtn: "କୁକୁରୁ-କୁ!",
+        legBrown: "🥚 ବ୍ରାଉନ୍ ଅଣ୍ଡା: +10",
+        legGold: "✨ ସୁନେଲି ଅଣ୍ଡା: +25",
+        legMud: "🪨 ପଥର: -1 ଲାଇଫ୍",
+        orderKicker: "ସିଧା ଫାର୍ମ ବୁକିଂ",
+        orderTitle: "WhatsApp ଅର୍ଡର କାଲକୁଲେଟର୍",
+        orderTag: "ସଠିକ୍ ଜୀବନ୍ତ ଓଜନ",
+        step1: "୧. ଆଇଟମ୍ ବାଛନ୍ତୁ",
+        step2: "୨. ପରିମାଣ / ୟୁନିଟ୍ ବାଛନ୍ତୁ",
+        step3: "୩. ନେବା ମାଧ୍ୟମ",
+        modes: ["Farm Pickup", "Local Delivery"],
+        namePh: "ଆପଣଙ୍କ ନାମ (ଇଚ୍ଛାଧୀନ)",
+        notePh: "ଠିକଣା / ନୋଟ୍ / ସମୟ",
+        totalSub: "ଆନୁମାନିକ ମୋଟ (ଜୀବନ୍ତ ଓଜନ ପରେ ଚୂଡ଼ାନ୍ତ)",
+        sendWa: "WhatsApp ରେ ଅର୍ଡର ପଠାନ୍ତୁ",
+        copyMsg: "ମେସେଜ୍ କପି",
+        copied: "ଅର୍ଡର ମେସେଜ୍ କପି ହେଲା!",
+        stepHelp: { kg: "ପିକଅପ୍ / ଡେଲିଭରି ସମୟରେ ଜୀବନ୍ତ ଓଜନ ହେବ।", egg: "ପ୍ରତିଦିନ ତାଜା ଦେଶୀ ଅଣ୍ଡା।", chick: "ଟିକା ଦିଆ ସୁସ୍ଥ ଚିଆଁ।", bulk: "ପକ୍ଷୀ ସଂଖ୍ୟା ଅନୁସାରେ ଦାମ୍।" },
+        waBody: (brand, item, qty, est, mode, name, note) =>
+          `Namaste ${brand}!\nମୋତେ ${qty} ${item} ଦରକାର।\nଆନୁମାନିକ ମୋଟ: ${est}\nମାଧ୍ୟମ: ${mode}${name ? `\nନାମ: ${name}` : ""}${note ? `\nନୋଟ୍/ଠିକଣା: ${note}` : ""}\nଦୟାକରି ଆଜିର ଜୀବନ୍ତ ଦାମ୍ ଓ ଉପଲବ୍ଧତା ଜଣାନ୍ତୁ।`,
+        whyKicker: "ଫାର୍ମ ଭରସା",
+        whyTitle: "କାହିଁକି Kukrukuk",
+        trust: [
+          { icon: "🌾", title: "ଫ୍ରି-ରେଞ୍ଜ ଦାନା ଖାଦ୍ୟ", desc: "ଖୋଲା ଗାଁରେ ପ୍ରାକୃତିକ ଦାନା ଖାଇ ବଢ଼ିଥିବା ପକ୍ଷୀ।" },
+          { icon: "🐓", title: "ସୁସ୍ଥ ଓ ଚଞ୍ଚଳ ଷ୍ଟକ୍", desc: "କେବଳ ସୁସ୍ଥ ଓ ଚଞ୍ଚଳ ଜୀବନ୍ତ ପକ୍ଷୀ ଓ ଚିଆଁ।" },
+          { icon: "⚖️", title: "ସଠିକ୍ ଜୀବନ୍ତ ଓଜନ", desc: "ଆପଣଙ୍କ ସାମ୍ନାରେ ଜୀବନ୍ତ ଓଜନ ଓ ସ୍ପଷ୍ଟ ଦାମ୍।" },
+          { icon: "🥚", title: "ପ୍ରତିଦିନ ତାଜା ଅଣ୍ଡା", desc: "ପ୍ରତିଦିନ ସକାଳେ ସଂଗ୍ରହ କରାଯାଇଥିବା ଦେଶୀ ଅଣ୍ଡା।" }
+        ],
+        revKicker: "ଗାଁ ଓ ସହରର ଭରସା",
+        revTitle: "ଗ୍ରାହକଙ୍କ ମତାମତ",
+        revTag: "4.9★ ସନ୍ତୁଷ୍ଟ ଗ୍ରାହକ",
+        reviews: [
+          { text: "ସକାଳୁ ବହୁତ ସୁସ୍ଥ ଦେଶୀ ମୁର୍ଗା ଓ ତାଜା ବ୍ରାଉନ୍ ଅଣ୍ଡା ମିଳିଲା। ସାମ୍ନାରେ ଜୀବନ୍ତ ଓଜନ କରି ସଠିକ୍ ଦାମ୍ ନେଲେ।", author: "ରମେଶ ମହାନ୍ତି", loc: "ବାରିପଦା ଟାଉନ୍" },
+          { text: "ମୁଁ ୨୦ଟି ଦେଶୀ ଚିଆଁ ନେଇଥିଲି, ସବୁ ଚିଆଁ ବହୁତ ସୁସ୍ଥ ଓ ଟିକା ଦିଆ। WhatsApp ରେ ତୁରନ୍ତ ଉତ୍ତର ମିଳେ।", author: "ସୁଜାତା ବେହେରା", loc: "ବେତନଟୀ ରୋଡ୍" },
+          { text: "କଡ଼କନାଥ ଓ ଦେଶୀ ମୁର୍ଗୀ ସିଧା ଗାଁ ଫାର୍ମରୁ ମିଳୁଥିବାରୁ ଗୁଣବତ୍ତା ଉପରେ ସମ୍ପୂର୍ଣ୍ଣ ଭରସା ଅଛି।", author: "ପ୍ରକାଶ ଦାସ", loc: "ତକତପୁର" }
+        ],
+        galKicker: "ଆମ ଗାଉଁଲି ଫାର୍ମ",
+        galTitle: "ଫାର୍ମ ଫଟୋ ଗ୍ୟାଲେରୀ",
+        galHint: "ବଡ଼ କରି ଦେଖନ୍ତୁ",
+        galCaps: ["ଫ୍ରି-ରେଞ୍ଜ ଦେଶୀ ମୁର୍ଗା", "ଜୀବନ୍ତ ଦେଶୀ ମୁର୍ଗୀ", "ଜୀବନ୍ତ କଡ଼କନାଥ ସ୍ପେଶାଲ୍", "ତାଜା ଦେଶୀ ବ୍ରାଉନ୍ ଅଣ୍ଡା", "ସୁସ୍ଥ ଦେଶୀ ଚିଆଁ", "ସକାଳର ଗାଉଁଲି ଫାର୍ମ"],
+        faqKicker: "ପ୍ରଶ୍ନ ଓ ଉତ୍ତର",
+        faqTitle: "ବାରମ୍ବାର ପଚରାଯାଉଥିବା ପ୍ରଶ୍ନ",
+        faqs: [
+          { q: "Kukrukuk ରେ କେବଳ ଜୀବନ୍ତ ପକ୍ଷୀ ମିଳନ୍ତି କି?", a: "ହଁ, Kukrukuk କେବଳ ଜୀବନ୍ତ ଦେଶୀ ପକ୍ଷୀ, ତାଜା ବ୍ରାଉନ୍ ଅଣ୍ଡା ଓ ସୁସ୍ଥ ଚିଆଁ ବିକ୍ରି କରେ।" },
+          { q: "ଦେଶୀ ଅଣ୍ଡା କେତେ ତାଜା?", a: "ପ୍ରତିଦିନ ସକାଳେ ଫାର୍ମରୁ ତାଜା ଦେଶୀ ଅଣ୍ଡା ସଂଗ୍ରହ କରାଯାଏ।" },
+          { q: "ଚିଆଁ ପାଇଁ ଆଗୁଆ ବୁକିଂ ଦରକାର କି?", a: "ହଁ, ଟିକା ଦିଆ ଚିଆଁ ବ୍ୟାଚ୍ ଅନୁସାରେ ମିଳୁଥିବାରୁ WhatsApp ରେ ଆଗୁଆ ବୁକିଂ ଭଲ।" },
+          { q: "ପିକଅପ୍ ସମୟରେ ଜୀବନ୍ତ ଓଜନ କିପରି ହୁଏ?", a: "ଆପଣଙ୍କ ସାମ୍ନାରେ ଜୀବନ୍ତ ପକ୍ଷୀର ଓଜନ କରି ଚୂଡ଼ାନ୍ତ ଦାମ୍ ସ୍ଥିର କରାଯାଏ।" },
+          { q: "ଲୋକାଲ୍ ଡେଲିଭରି ସମୟ କେତେବେଳେ?", a: "ଫାର୍ମ ଖୋଲା ସମୟ ମଧ୍ୟରେ ସକାଳ ଓ ସନ୍ଧ୍ୟାରେ ଡେଲିଭରି ସ୍ଲଟ୍ WhatsApp ରେ ସ୍ଥିର ହୁଏ।" }
+        ],
+        shareTitle: "ସାଙ୍ଗ ଓ ପଡ଼ୋଶୀଙ୍କୁ ପଠାନ୍ତୁ",
+        shareSub: "QR ସ୍କାନ୍ କରନ୍ତୁ କିମ୍ବା WhatsApp ରେ ସିଧା ଫାର୍ମ ଲିଙ୍କ୍ ସେୟାର୍ କରନ୍ତୁ।",
+        shareBtn: "WhatsApp ରେ ସେୟାର୍ କରନ୍ତୁ",
+        shareMsg: (brand) => `🐓 *${brand} — ଜୀବନ୍ତ ଦେଶୀ ପୋଲ୍ଟ୍ରି ଫାର୍ମ*\nତାଜା ଜୀବନ୍ତ ଦେଶୀ ମୁର୍ଗା, ମୁର୍ଗୀ, କଡ଼କନାଥ, ବ୍ରାଉନ୍ ଅଣ୍ଡା ଓ ଟିକା ଦିଆ ଚିଆଁ ସିଧା ଫାର୍ମରୁ ଅର୍ଡର କରନ୍ତୁ!\nରେଟ୍ ତାଲିକା ଦେଖନ୍ତୁ:`,
+        noNumDesc: "ମାଲିକ ଏପର୍ଯ୍ୟନ୍ତ ତାଙ୍କର ୧୦-ଅଙ୍କ ବିଶିଷ୍ଟ WhatsApp ନମ୍ବର ଯୋଡ଼ି ନାହାନ୍ତି। ଆପଣ ତଳେ ଥିବା ମେସେଜ୍ କପି କରିପାରିବେ — କିମ୍ବା Owner Settings ରେ ନମ୍ବର ଯୋଡ଼ନ୍ତୁ।",
+        mobCalc: "କାଲକୁଲେଟର୍",
+        ftrLinks: { rates: "ରେଟ୍ ତାଲିକା", combos: "ଫାର୍ମ କମ୍ବୋ", game: "ଗେମ୍ ଷ୍ଟେସନ୍", order: "କାଲକୁଲେଟର୍", gal: "ଗ୍ୟାଲେରୀ", faq: "ପ୍ରଶ୍ନୋତ୍ତର" }
+      }
+    };
+
+    const QTY_PRESETS = {
+      kg: [1, 1.5, 2, 3, 5],
+      egg: [6, 10, 12, 30],
+      chick: [5, 10, 20, 50],
+      bulk: [5, 10, 20, 50]
+    };
+
+    /* =====================================================================
+       4. STATE & STORAGE
+    ====================================================================== */
+    const STORAGE_KEY = "kukrukuk_config_v1";
+
+    function loadEmbeddedConfig() {
+      const el = document.getElementById("kk-config");
+      try { return JSON.parse(el ? el.textContent : "{}"); }
+      catch (e) { return {}; }
+    }
+    function cloneObj(o) { return JSON.parse(JSON.stringify(o)); }
+
+    const DEFAULT_CFG = loadEmbeddedConfig();
+    let CONFIG = cloneObj(DEFAULT_CFG);
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (parsed && Array.isArray(parsed.products) && parsed.products.length > 0) {
+          CONFIG = Object.assign(cloneObj(DEFAULT_CFG), parsed);
+        }
+      }
+    } catch (e) {}
+
+    let lang = I18N[CONFIG.defaultLang] ? CONFIG.defaultLang : "hinglish";
+    let selProdId = CONFIG.products[0].id;
+    let selQty = 1;
+    let selModeIdx = 0;
+    let lbIdx = 0;
+    let ownerTab = "shop";
+
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg; t.classList.add("show");
+      clearTimeout(t._id);
+      t._id = setTimeout(() => t.classList.remove("show"), 2600);
+    }
+
+    function formatWaNumber(raw) {
+      const d = String(raw || "").replace(/\D/g, "");
+      if (d.length === 10) return "91" + d;
+      if (d.length === 12 && d.startsWith("91")) return d;
+      return d.length >= 10 ? d : "";
+    }
+
+    function getProduct(id) {
+      return CONFIG.products.find(p => p.id === id) || CONFIG.products[0];
+    }
+    function getProdImg(p) {
+      return (p && p.customImg && p.customImg.length > 20) ? p.customImg : (SVG_ART[p.imgKey] || SVG_ART.murga);
+    }
+    function getHeroImg() {
+      return (CONFIG.heroCustomImg && CONFIG.heroCustomImg.length > 20) ? CONFIG.heroCustomImg : SVG_ART.murga;
+    }
+    function getGalImg(key, fallback) {
+      const c = CONFIG.galleryCustomImgs && CONFIG.galleryCustomImgs[key];
+      return (c && c.length > 20) ? c : fallback;
+    }
+
+    function formatQtyLabel(unit, val) {
+      if (unit === "kg") return val >= 5 ? `${val} kg+` : `${val} kg`;
+      if (unit === "egg") return val === 30 ? "30 pcs Tray" : `${val} eggs`;
+      if (unit === "chick") return `${val} chicks`;
+      return `${val}+ birds`;
+    }
+
+    function buildOrderData() {
+      const L = I18N[lang];
+      const prod = getProduct(selProdId);
+      const qtyLbl = formatQtyLabel(prod.unit, selQty);
+      const mode = L.modes[selModeIdx] || L.modes[0];
+      const name = (document.getElementById("custName")?.value || "").trim();
+      const note = (document.getElementById("custNote")?.value || "").trim();
+      const isCustom = prod.unit === "bulk" || !prod.price || (prod.unit === "kg" && selQty >= 5);
+      const est = isCustom ? L.customQuote : `~₹${Math.round(prod.price * selQty)}`;
+      const msg = L.waBody(CONFIG.brandName, prod.name, qtyLbl, est, mode, name, note);
+      return { prod, qtyLbl, est, mode, msg };
+    }
+
+    function triggerWhatsApp() {
+      const msg = buildOrderData().msg;
+      const wa = formatWaNumber(CONFIG.whatsapp);
+      if (!wa) {
+        document.getElementById("noNumDesc").textContent = I18N[lang].noNumDesc;
+        document.getElementById("noNumMsgBox").textContent = msg;
+        document.getElementById("noNumModal").classList.add("open");
+        return;
+      }
+      window.open(`https://wa.me/${wa}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+    }
+
+    function copyTextSafe(text) {
+      try {
+        const ta = document.createElement("textarea");
+        ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast(I18N[lang].copied);
+      } catch (e) { showToast("Please copy manually."); }
+    }
+
+    function buildOfflineQrSvg() {
+      const cells = [];
+      const size = 15;
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          const inTL = r < 4 && c < 4;
+          const inTR = r < 4 && c >= size - 4;
+          const inBL = r >= size - 4 && c < 4;
+          if (inTL || inTR || inBL) continue;
+          if (((r * 7 + c * 13 + r * c) % 3) === 0) {
+            cells.push(`<rect x="${c * 4 + 4}" y="${r * 4 + 4}" width="3.4" height="3.4" rx="0.6" fill="#291C12"/>`);
+          }
+        }
+      }
+      return `
+        <svg viewBox="0 0 68 68" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-label="Share QR">
+          <rect width="68" height="68" rx="6" fill="#FFF"/>
+          <rect x="4" y="4" width="14" height="14" rx="2" fill="none" stroke="#C2410C" stroke-width="2.5"/>
+          <rect x="8" y="8" width="6" height="6" fill="#291C12"/>
+          <rect x="50" y="4" width="14" height="14" rx="2" fill="none" stroke="#C2410C" stroke-width="2.5"/>
+          <rect x="54" y="8" width="6" height="6" fill="#291C12"/>
+          <rect x="4" y="50" width="14" height="14" rx="2" fill="none" stroke="#C2410C" stroke-width="2.5"/>
+          <rect x="8" y="54" width="6" height="6" fill="#291C12"/>
+          ${cells.join("")}
+        </svg>
+      `;
+    }
+
+    /* =====================================================================
+       5. INTERACTIVE HERO FARMYARD SCENE SETUP
+    ====================================================================== */
+    let bubbleTimer = null;
+    function triggerBirdReaction(birdType, actorEl) {
+      const L = I18N[lang];
+      const bubble = document.getElementById("birdSpeechBubble");
+      if (bubble) {
+        bubble.textContent = L.birdCalls[birdType] || "Kukru-ku! 🐓";
+        if (birdType === "murgi") {
+          bubble.style.left = "16px";
+          bubble.style.right = "auto";
+        } else if (birdType === "chick") {
+          bubble.style.left = "auto";
+          bubble.style.right = "16px";
+        } else {
+          bubble.style.left = "auto";
+          bubble.style.right = "28px";
+        }
+        bubble.classList.add("show");
+        clearTimeout(bubbleTimer);
+        bubbleTimer = setTimeout(() => bubble.classList.remove("show"), 1800);
+      }
+
+      if (actorEl) {
+        actorEl.classList.remove("bird-pop");
+        void actorEl.offsetWidth;
+        actorEl.classList.add("bird-pop");
+      }
+      playFarmSound(birdType);
+    }
+
+    function bindHeroBirds() {
+      const slot = document.getElementById("heroVisualSlot");
+      if (!slot) return;
+      slot.querySelectorAll(".bird-actor").forEach(actor => {
+        actor.onclick = () => triggerBirdReaction(actor.dataset.bird, actor);
+      });
+    }
+
+    function updateHeroVisual() {
+      const slot = document.getElementById("heroVisualSlot");
+      const tapHint = document.getElementById("tapBirdHint");
+      const sndBtn = document.getElementById("btnSoundToggle");
+
+      if (CONFIG.heroCustomImg && CONFIG.heroCustomImg.length > 20) {
+        slot.innerHTML = `<img src="${CONFIG.heroCustomImg}" alt="${CONFIG.brandName} Live Farm" style="width:100%;height:100%;object-fit:cover;" />`;
+        tapHint.style.display = "none";
+        sndBtn.style.display = "none";
+      } else {
+        tapHint.style.display = "inline-flex";
+        sndBtn.style.display = "inline-flex";
+        bindHeroBirds();
+      }
+    }
+
+    /* =====================================================================
+       6. RENDER UI
+    ====================================================================== */
+    function renderAll() {
+      const L = I18N[lang];
+      document.title = `${CONFIG.brandName} — Free-Range Live Desi Poultry Farm`;
+
+      document.getElementById("hdrBrandName").textContent = CONFIG.brandName;
+      document.getElementById("hdrSub").textContent = L.sub;
+      document.getElementById("hdrWaLabel").textContent = L.hdrOrder;
+      document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.dataset.lang === lang));
+
+      document.getElementById("liveBadgeLabel").textContent = L.liveBadge;
+      document.getElementById("liveTickerText").textContent = CONFIG.liveTicker || DEFAULT_CFG.liveTicker;
+
+      document.getElementById("heroPill").textContent = L.heroPill;
+      document.getElementById("heroHeadline").textContent = L.heroHeadline;
+      document.getElementById("heroSubtitle").textContent = L.heroSubtitle;
+      document.getElementById("heroChip1").textContent = L.chips[0];
+      document.getElementById("heroChip2").textContent = L.chips[1];
+      document.getElementById("heroChip3").textContent = L.chips[2];
+      document.getElementById("heroWaLabel").textContent = L.heroWa;
+      document.getElementById("heroRatesBtn").textContent = L.heroRates;
+      document.getElementById("heroGameBtn").textContent = L.heroGameBtn;
+      document.getElementById("heroNote").textContent = L.heroNote;
+      document.getElementById("tapBirdHint").textContent = L.tapHint;
+      document.getElementById("soundToggleLabel").textContent = soundEnabled ? L.soundOn : L.soundOff;
+      document.getElementById("gameSoundLbl").textContent = soundEnabled ? L.soundOn : L.soundOff;
+      updateHeroVisual();
+      document.getElementById("heroFloatText").textContent = L.heroFloat;
+      document.getElementById("heroFloatBrand").textContent = CONFIG.brandName;
+
+      // Rates Grid
+      document.getElementById("ratesKicker").textContent = L.ratesKicker;
+      document.getElementById("ratesTitle").textContent = L.ratesTitle;
+      document.getElementById("ratesTag").textContent = L.ratesTag;
+      const cg = document.getElementById("catalogGrid"); cg.innerHTML = "";
+      CONFIG.products.forEach((p, idx) => {
+        const card = document.createElement("article"); card.className = "prod-card";
+        const wrap = document.createElement("div"); wrap.className = "prod-img-wrap";
+        const img = document.createElement("img"); img.src = getProdImg(p); img.alt = p.name;
+        const st = document.createElement("span"); st.className = `status-pill status-${p.status}`;
+        const dot = document.createElement("span"); dot.className = "status-dot";
+        const stTxt = document.createElement("span"); stTxt.textContent = L.status[p.status] || "Available";
+        st.append(dot, stTxt);
+        const pr = document.createElement("span"); pr.className = "prod-price-badge";
+        pr.textContent = (p.unit === "bulk" || !p.price) ? L.customQuote : `₹${p.price} / ${p.unit}`;
+        wrap.append(img, st, pr);
+        wrap.addEventListener("click", () => openLightbox(idx));
+
+        const body = document.createElement("div"); body.className = "prod-body";
+        const h3 = document.createElement("h3"); h3.className = "prod-name"; h3.textContent = p.name;
+        const sub = document.createElement("div"); sub.className = "prod-sub"; sub.textContent = p.sub;
+        const desc = document.createElement("p"); desc.className = "prod-desc"; desc.textContent = p.desc;
+
+        const row = document.createElement("div"); row.className = "prod-btn-row";
+        const bPick = document.createElement("button"); bPick.type = "button"; bPick.className = "btn-pick"; bPick.textContent = L.btnPick;
+        bPick.addEventListener("click", () => {
+          selProdId = p.id; selQty = (QTY_PRESETS[p.unit] || [1])[0];
+          renderCalculator();
+          document.getElementById("order").scrollIntoView({ behavior: "smooth" });
+        });
+        const bWa = document.createElement("button"); bWa.type = "button"; bWa.className = "btn-card-wa"; bWa.textContent = `💬 ${L.btnEnquire}`;
+        bWa.addEventListener("click", () => {
+          selProdId = p.id; selQty = (QTY_PRESETS[p.unit] || [1])[0];
+          renderCalculator(); triggerWhatsApp();
+        });
+        row.append(bPick, bWa);
+        body.append(h3, sub, desc, row);
+        card.append(wrap, body); cg.appendChild(card);
+      });
+
+      // Quick Combo Deals
+      document.getElementById("comboKicker").textContent = L.comboKicker;
+      document.getElementById("comboTitle").textContent = L.comboTitle;
+      document.getElementById("comboTag").textContent = L.comboTag;
+      const cmg = document.getElementById("comboGrid"); cmg.innerHTML = "";
+      L.combos.forEach(cb => {
+        const card = document.createElement("div"); card.className = "combo-card";
+        const bdg = document.createElement("span"); bdg.className = "combo-badge"; bdg.textContent = cb.badge;
+        const ttl = document.createElement("h3"); ttl.className = "combo-title"; ttl.textContent = cb.title;
+        const itm = document.createElement("p"); itm.className = "combo-items"; itm.textContent = cb.items;
+        const prow = document.createElement("div"); prow.className = "combo-price-row";
+        const pr = document.createElement("span"); pr.className = "combo-price"; pr.textContent = cb.price;
+        const sv = document.createElement("span"); sv.className = "combo-save"; sv.textContent = cb.save;
+        prow.append(pr, sv);
+
+        const btn = document.createElement("button"); btn.type = "button"; btn.className = "btn-wa";
+        btn.style.minHeight = "42px"; btn.style.fontSize = "13px"; btn.style.marginTop = "4px";
+        btn.textContent = `💬 ${L.comboBtn}`;
+        btn.addEventListener("click", () => {
+          const matched = CONFIG.products.find(x => x.id === cb.prodId) || CONFIG.products[0];
+          selProdId = matched.id;
+          selQty = cb.qty;
+          const noteEl = document.getElementById("custNote");
+          if (noteEl && !noteEl.value.trim()) noteEl.value = cb.extraNote;
+          renderCalculator();
+          triggerWhatsApp();
+        });
+
+        card.append(bdg, ttl, itm, prow, btn);
+        cmg.appendChild(card);
+      });
+
+      // Game Station Labels
+      document.getElementById("gameKicker").textContent = L.gameKicker;
+      document.getElementById("gameTitle").textContent = L.gameTitle;
+      document.getElementById("gameTag").textContent = L.gameTag;
+      document.getElementById("lblGameScore").textContent = L.gameScore;
+      document.getElementById("lblGameBest").textContent = L.gameBest;
+      document.getElementById("btnGameCrowLbl").textContent = L.gameCrowBtn;
+      document.getElementById("legBrown").textContent = L.legBrown;
+      document.getElementById("legGold").textContent = L.legGold;
+      document.getElementById("legMud").textContent = L.legMud;
+      document.getElementById("gameRewardText").textContent = L.gameRewardText;
+      document.getElementById("btnClaimRewardLbl").textContent = L.gameClaimBtn;
+      if (!gameState.running) {
+        document.getElementById("gameOverlayTitle").textContent = gameState.played ? (gameState.score >= 50 ? L.gameWinTitle : L.gameOverTitle) : L.gameOverlayTitle;
+        document.getElementById("gameOverlayDesc").textContent = gameState.played ? `${L.gameScore}: ${gameState.score} • ${L.gameBest}: ${gameState.best}` : L.gameOverlayDesc;
+        document.getElementById("btnGameStartLbl").textContent = gameState.played ? L.gameAgain : L.gameStart;
+      }
+
+      renderCalculator();
+
+      // Why Kukrukuk
+      document.getElementById("whyKicker").textContent = L.whyKicker;
+      document.getElementById("whyTitle").textContent = L.whyTitle;
+      const tg = document.getElementById("trustGrid"); tg.innerHTML = "";
+      L.trust.forEach(item => {
+        const c = document.createElement("div"); c.className = "trust-card";
+        const ic = document.createElement("div"); ic.className = "trust-icon"; ic.textContent = item.icon;
+        const ti = document.createElement("div"); ti.className = "trust-title"; ti.textContent = item.title;
+        const de = document.createElement("div"); de.className = "trust-desc"; de.textContent = item.desc;
+        c.append(ic, ti, de); tg.appendChild(c);
+      });
+
+      // Local Customer Reviews
+      document.getElementById("revKicker").textContent = L.revKicker;
+      document.getElementById("revTitle").textContent = L.revTitle;
+      document.getElementById("revTag").textContent = L.revTag;
+      const rg = document.getElementById("reviewGrid"); rg.innerHTML = "";
+      L.reviews.forEach(rv => {
+        const card = document.createElement("div"); card.className = "review-card";
+        const st = document.createElement("div"); st.className = "review-stars"; st.textContent = "★★★★★";
+        const tx = document.createElement("p"); tx.className = "review-text"; tx.textContent = `“${rv.text}”`;
+        const au = document.createElement("div"); au.className = "review-author";
+        const nm = document.createElement("span"); nm.textContent = `${rv.author} • ${rv.loc}`;
+        const vf = document.createElement("span"); vf.className = "verified-tag"; vf.textContent = "✓ Verified Buyer";
+        au.append(nm, vf);
+        card.append(st, tx, au);
+        rg.appendChild(card);
+      });
+
+      // Gallery
+      document.getElementById("galKicker").textContent = L.galKicker;
+      document.getElementById("galTitle").textContent = L.galTitle;
+      document.getElementById("galHint").textContent = L.galHint;
+      const gg = document.getElementById("galleryGrid"); gg.innerHTML = "";
+      getGalleryList().forEach((item, idx) => {
+        const btn = document.createElement("button"); btn.type = "button"; btn.className = "gal-tile";
+        const img = document.createElement("img"); img.src = item.src; img.alt = item.cap;
+        const cap = document.createElement("span"); cap.className = "gal-cap"; cap.textContent = item.cap;
+        btn.append(img, cap);
+        btn.addEventListener("click", () => openLightbox(idx));
+        gg.appendChild(btn);
+      });
+
+      // FAQ
+      document.getElementById("faqKicker").textContent = L.faqKicker;
+      document.getElementById("faqTitle").textContent = L.faqTitle;
+      const fl = document.getElementById("faqList"); fl.innerHTML = "";
+      L.faqs.forEach((f, idx) => {
+        const item = document.createElement("div"); item.className = `faq-item ${idx === 0 ? "open" : ""}`;
+        const q = document.createElement("button"); q.type = "button"; q.className = "faq-q";
+        const qt = document.createElement("span"); qt.textContent = f.q;
+        const ch = document.createElement("span"); ch.className = "faq-chev"; ch.textContent = "▼";
+        q.append(qt, ch);
+        q.addEventListener("click", () => item.classList.toggle("open"));
+        const a = document.createElement("div"); a.className = "faq-a"; a.textContent = f.a;
+        item.append(q, a); fl.appendChild(item);
+      });
+
+      // Footer & Share QR Card
+      const qrSlot = document.getElementById("ftrQrSlot");
+      if (qrSlot && !qrSlot.hasChildNodes()) {
+        qrSlot.innerHTML = buildOfflineQrSvg();
+      }
+      document.getElementById("shareCardTitle").textContent = L.shareTitle;
+      document.getElementById("shareCardSub").textContent = L.shareSub;
+      document.getElementById("shareCardBtnLbl").textContent = L.shareBtn;
+
+      document.getElementById("ftrBrandName").textContent = CONFIG.brandName;
+      document.getElementById("ftrMeta").textContent = `${CONFIG.location || "Your Village / Town"} • ${CONFIG.hours}`;
+      document.getElementById("ftrLinkRates").textContent = L.ftrLinks.rates;
+      document.getElementById("ftrLinkCombos").textContent = L.ftrLinks.combos;
+      document.getElementById("ftrLinkGame").textContent = L.ftrLinks.game;
+      document.getElementById("ftrLinkOrder").textContent = L.ftrLinks.order;
+      document.getElementById("ftrLinkGal").textContent = L.ftrLinks.gal;
+      document.getElementById("ftrLinkFaq").textContent = L.ftrLinks.faq;
+      document.getElementById("ftrWaLabel").textContent = L.heroWa;
+      document.getElementById("ftrCopy").textContent = `© 2026 ${CONFIG.brandName} • Live Desi Birds, Fresh Eggs & Chicks Only.`;
+      document.getElementById("mobWaLabel").textContent = L.heroWa;
+      document.getElementById("mobCalcLabel").textContent = L.mobCalc;
+    }
+
+    function getGalleryList() {
+      const L = I18N[lang];
+      return [
+        { key: "g1", src: getGalImg("g1", getHeroImg()), cap: L.galCaps[0] },
+        { key: "g2", src: getGalImg("g2", SVG_ART.murgi), cap: L.galCaps[1] },
+        { key: "g3", src: getGalImg("g3", SVG_ART.kadaknath), cap: L.galCaps[2] },
+        { key: "g4", src: getGalImg("g4", SVG_ART.eggs), cap: L.galCaps[3] },
+        { key: "g5", src: getGalImg("g5", SVG_ART.chicks), cap: L.galCaps[4] },
+        { key: "g6", src: getGalImg("g6", SVG_ART.flock), cap: L.galCaps[5] }
+      ];
+    }
+
+    function renderCalculator() {
+      const L = I18N[lang];
+      const info = buildOrderData();
+
+      document.getElementById("orderKicker").textContent = L.orderKicker;
+      document.getElementById("orderTitle").textContent = L.orderTitle;
+      document.getElementById("orderTag").textContent = L.orderTag;
+      document.getElementById("lblStep1").textContent = L.step1;
+      document.getElementById("lblStep2").textContent = L.step2;
+      document.getElementById("lblStep3").textContent = L.step3;
+      document.getElementById("custName").placeholder = L.namePh;
+      document.getElementById("custNote").placeholder = L.notePh;
+      document.getElementById("lblTotalSub").textContent = L.totalSub;
+      document.getElementById("lblTotalAmt").textContent = info.est;
+      document.getElementById("lblSelectedBadge").textContent = info.prod.name;
+      document.getElementById("waPreviewBox").textContent = info.msg;
+      document.getElementById("lblSendCalcWa").textContent = L.sendWa;
+      document.getElementById("btnCopyCalcMsg").textContent = L.copyMsg;
+      document.getElementById("stepValLabel").textContent = info.qtyLbl;
+      document.getElementById("stepHelperNote").textContent = L.stepHelp[info.prod.unit] || "";
+
+      const pp = document.getElementById("calcProductPills"); pp.innerHTML = "";
+      CONFIG.products.forEach(p => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = `sel-pill ${p.id === selProdId ? "active" : ""}`;
+        b.textContent = p.name;
+        b.addEventListener("click", () => { selProdId = p.id; selQty = (QTY_PRESETS[p.unit] || [1])[0]; renderCalculator(); });
+        pp.appendChild(b);
+      });
+
+      const qp = document.getElementById("calcQtyPills"); qp.innerHTML = "";
+      (QTY_PRESETS[info.prod.unit] || [1, 2, 3]).forEach(v => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = `sel-pill ${v === selQty ? "active" : ""}`;
+        b.textContent = formatQtyLabel(info.prod.unit, v);
+        b.addEventListener("click", () => { selQty = v; renderCalculator(); });
+        qp.appendChild(b);
+      });
+
+      const mp = document.getElementById("calcModePills"); mp.innerHTML = "";
+      L.modes.forEach((m, i) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = `sel-pill forest ${i === selModeIdx ? "active" : ""}`;
+        b.textContent = m;
+        b.addEventListener("click", () => { selModeIdx = i; renderCalculator(); });
+        mp.appendChild(b);
+      });
+    }
+
+    function openLightbox(idx) {
+      const list = getGalleryList();
+      lbIdx = (idx + list.length) % list.length;
+      document.getElementById("lbImg").src = list[lbIdx].src;
+      document.getElementById("lbCap").textContent = list[lbIdx].cap;
+      document.getElementById("lightboxModal").classList.add("open");
+    }
+
+    /* =====================================================================
+       7. KUKRUKUK GAME STATION — DESI EGG CATCHER ENGINE
+    ====================================================================== */
+    const GAME_BEST_KEY = "kukrukuk_egg_best_v1";
+    const gameState = {
+      running: false,
+      played: false,
+      score: 0,
+      best: Number(localStorage.getItem(GAME_BEST_KEY) || 0),
+      lives: 3,
+      timeLeft: 30,
+      basketX: 0.5,
+      items: [],
+      particles: [],
+      spawnTimer: 0,
+      lastTs: 0,
+      rafId: null,
+      moveDir: 0
+    };
+
+    function resizeGameCanvas() {
+      const canvas = document.getElementById("eggGameCanvas");
+      const wrap = document.getElementById("gameCanvasWrap");
+      if (!canvas || !wrap) return;
+      const w = wrap.clientWidth || 320;
+      const h = wrap.clientHeight || 360;
+      if (canvas.width !== w || canvas.height !== h) {
+        canvas.width = w;
+        canvas.height = h;
+      }
+      if (!gameState.running) drawGameScene();
+    }
+
+    function updateGameHud() {
+      document.getElementById("gameScoreVal").textContent = gameState.score;
+      document.getElementById("gameBestVal").textContent = gameState.best;
+      document.getElementById("gameLivesVal").textContent = Math.max(0, gameState.lives);
+      document.getElementById("gameTimeVal").textContent = `${Math.max(0, Math.ceil(gameState.timeLeft))}s`;
+    }
+
+    function startEggGame() {
+      resizeGameCanvas();
+      gameState.running = true;
+      gameState.played = true;
+      gameState.score = 0;
+      gameState.lives = 3;
+      gameState.timeLeft = 30;
+      gameState.items = [];
+      gameState.particles = [];
+      gameState.spawnTimer = 0;
+      gameState.lastTs = performance.now();
+      document.getElementById("gameOverlay").classList.add("hidden");
+      document.getElementById("gameRewardBox").style.display = "none";
+      updateGameHud();
+      playFarmSound("murga");
+      if (gameState.rafId) cancelAnimationFrame(gameState.rafId);
+      gameState.rafId = requestAnimationFrame(gameLoop);
+    }
+
+    function endEggGame() {
+      gameState.running = false;
+      if (gameState.rafId) cancelAnimationFrame(gameState.rafId);
+      if (gameState.score > gameState.best) {
+        gameState.best = gameState.score;
+        try { localStorage.setItem(GAME_BEST_KEY, String(gameState.best)); } catch (e) {}
+      }
+      updateGameHud();
+      const L = I18N[lang];
+      const wonBonus = gameState.score >= 50;
+      document.getElementById("gameOverlayTitle").textContent = wonBonus ? L.gameWinTitle : L.gameOverTitle;
+      document.getElementById("gameOverlayDesc").textContent = `${L.gameScore}: ${gameState.score} • ${L.gameBest}: ${gameState.best}`;
+      document.getElementById("gameRewardBox").style.display = wonBonus ? "flex" : "none";
+      document.getElementById("btnGameStartLbl").textContent = L.gameAgain;
+      document.getElementById("gameOverlay").classList.remove("hidden");
+      playFarmSound(wonBonus ? "gold" : "thud");
+    }
+
+    function spawnBurst(x, y, color) {
+      for (let i = 0; i < 8; i++) {
+        const ang = (Math.PI * 2 * i) / 8;
+        gameState.particles.push({
+          x, y,
+          vx: Math.cos(ang) * (1.8 + Math.random() * 2.2),
+          vy: Math.sin(ang) * (1.8 + Math.random() * 2.2),
+          life: 1,
+          color
+        });
+      }
+    }
+
+    function drawGameScene() {
+      const canvas = document.getElementById("eggGameCanvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      const w = canvas.width;
+      const h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+
+      ctx.fillStyle = "rgba(255,251,235,0.72)";
+      ctx.beginPath(); ctx.arc(w * 0.82, h * 0.16, 36, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = "rgba(255,251,235,0.55)";
+      ctx.beginPath(); ctx.ellipse(w * 0.22, h * 0.18, 42, 14, 0, 0, Math.PI * 2); ctx.fill();
+
+      ctx.fillStyle = "#65A30D";
+      ctx.beginPath(); ctx.moveTo(0, h * 0.82); ctx.quadraticCurveTo(w * 0.5, h * 0.72, w, h * 0.84); ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = "#15803D";
+      ctx.fillRect(0, h * 0.86, w, h * 0.14);
+
+      gameState.items.forEach(it => {
+        ctx.save();
+        ctx.translate(it.x, it.y);
+        if (it.type === "brown") {
+          ctx.fillStyle = "#C2410C";
+          ctx.beginPath(); ctx.ellipse(0, 0, 14, 18, 0, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = "#FED7AA";
+          ctx.beginPath(); ctx.ellipse(-4, -5, 4, 6, -0.3, 0, Math.PI * 2); ctx.fill();
+        } else if (it.type === "gold") {
+          ctx.fillStyle = "#FACC15";
+          ctx.shadowColor = "#FEF08A"; ctx.shadowBlur = 12;
+          ctx.beginPath(); ctx.ellipse(0, 0, 15, 19, 0, 0, Math.PI * 2); ctx.fill();
+          ctx.shadowBlur = 0;
+          ctx.fillStyle = "#FFFBEB";
+          ctx.beginPath(); ctx.ellipse(-4, -6, 4.5, 6.5, -0.3, 0, Math.PI * 2); ctx.fill();
+        } else {
+          ctx.fillStyle = "#57534E";
+          ctx.beginPath(); ctx.arc(0, 0, 14, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = "#292524";
+          ctx.beginPath(); ctx.arc(3, 3, 7, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.restore();
+      });
+
+      gameState.particles.forEach(p => {
+        ctx.globalAlpha = Math.max(0, p.life);
+        ctx.fillStyle = p.color;
+        ctx.beginPath(); ctx.arc(p.x, p.y, 4, 0, Math.PI * 2); ctx.fill();
+      });
+      ctx.globalAlpha = 1;
+
+      const bw = Math.min(96, Math.max(74, w * 0.19));
+      const bh = 38;
+      const bx = Math.max(bw / 2 + 6, Math.min(w - bw / 2 - 6, gameState.basketX * w));
+      const by = h - 46;
+
+      ctx.save();
+      ctx.translate(bx, by);
+      ctx.fillStyle = "#92400E";
+      ctx.beginPath();
+      ctx.moveTo(-bw / 2, 0);
+      ctx.lineTo(bw / 2, 0);
+      ctx.lineTo(bw * 0.36, bh);
+      ctx.lineTo(-bw * 0.36, bh);
+      ctx.closePath();
+      ctx.fill();
+      ctx.strokeStyle = "#F59E0B";
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(-bw * 0.44, 13); ctx.lineTo(bw * 0.44, 13);
+      ctx.moveTo(-bw * 0.40, 26); ctx.lineTo(bw * 0.40, 26);
+      ctx.stroke();
+      ctx.fillStyle = "#D97706";
+      ctx.strokeStyle = "#FDE68A";
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.roundRect(-bw / 2 - 4, -7, bw + 8, 12, 6);
+      ctx.fill(); ctx.stroke();
+      ctx.restore();
+    }
+
+    function gameLoop(ts) {
+      if (!gameState.running) return;
+      const dt = Math.min(0.05, (ts - gameState.lastTs) / 1000);
+      gameState.lastTs = ts;
+
+      const canvas = document.getElementById("eggGameCanvas");
+      const w = canvas.width;
+      const h = canvas.height;
+
+      if (gameState.moveDir !== 0) {
+        gameState.basketX = Math.max(0.08, Math.min(0.92, gameState.basketX + gameState.moveDir * dt * 1.15));
+      }
+
+      gameState.timeLeft -= dt;
+      if (gameState.timeLeft <= 0) { endEggGame(); return; }
+
+      gameState.spawnTimer -= dt;
+      if (gameState.spawnTimer <= 0) {
+        const r = Math.random();
+        const type = r < 0.18 ? "gold" : (r < 0.38 ? "mud" : "brown");
+        const speed = (150 + Math.random() * 90) + (30 - gameState.timeLeft) * 3;
+        gameState.items.push({
+          type,
+          x: 24 + Math.random() * Math.max(40, w - 48),
+          y: -22,
+          vy: speed
+        });
+        gameState.spawnTimer = Math.max(0.45, 0.92 - (30 - gameState.timeLeft) * 0.012);
+      }
+
+      const bw = Math.min(96, Math.max(74, w * 0.19));
+      const bx = Math.max(bw / 2 + 6, Math.min(w - bw / 2 - 6, gameState.basketX * w));
+      const by = h - 46;
+
+      for (let i = gameState.items.length - 1; i >= 0; i--) {
+        const it = gameState.items[i];
+        it.y += it.vy * dt;
+
+        if (it.y >= by - 12 && it.y <= by + 24 && Math.abs(it.x - bx) <= bw * 0.56) {
+          if (it.type === "brown") {
+            gameState.score += 10;
+            spawnBurst(it.x, by, "#FED7AA");
+            playFarmSound("murgi");
+          } else if (it.type === "gold") {
+            gameState.score += 25;
+            spawnBurst(it.x, by, "#FDE047");
+            playFarmSound("gold");
+          } else {
+            gameState.lives -= 1;
+            spawnBurst(it.x, by, "#78716C");
+            playFarmSound("thud");
+            if (gameState.lives <= 0) { updateGameHud(); endEggGame(); return; }
+          }
+          gameState.items.splice(i, 1);
+          updateGameHud();
+          continue;
+        }
+
+        if (it.y > h + 24) {
+          if (it.type !== "mud") {
+            gameState.lives -= 1;
+            playFarmSound("thud");
+            updateGameHud();
+            if (gameState.lives <= 0) { endEggGame(); return; }
+          }
+          gameState.items.splice(i, 1);
+        }
+      }
+
+      for (let i = gameState.particles.length - 1; i >= 0; i--) {
+        const p = gameState.particles[i];
+        p.x += p.vx; p.y += p.vy; p.life -= dt * 2.4;
+        if (p.life <= 0) gameState.particles.splice(i, 1);
+      }
+
+      updateGameHud();
+      drawGameScene();
+      gameState.rafId = requestAnimationFrame(gameLoop);
+    }
+
+    /* =====================================================================
+       8. OWNER STUDIO MODAL & EXPORT
+    ====================================================================== */
+    function downscalePhoto(file, cb) {
+      if (!file || !file.type.startsWith("image/")) return;
+      const r = new FileReader();
+      r.onload = ev => {
+        const img = new Image();
+        img.onload = () => {
+          const maxW = 800;
+          let w = img.width, h = img.height;
+          if (w > maxW) { h = Math.round((h * maxW) / w); w = maxW; }
+          const c = document.createElement("canvas"); c.width = w; c.height = h;
+          c.getContext("2d").drawImage(img, 0, 0, w, h);
+          cb(c.toDataURL("image/jpeg", 0.78));
+        };
+        img.src = ev.target.result;
+      };
+      r.readAsDataURL(file);
+    }
+
+    function renderOwnerBody() {
+      document.querySelectorAll(".owner-tab-btn").forEach(b => b.classList.toggle("active", b.dataset.otab === ownerTab));
+      const body = document.getElementById("ownerBody"); body.innerHTML = "";
+
+      if (ownerTab === "shop") {
+        const waFmt = formatWaNumber(CONFIG.whatsapp);
+        body.innerHTML = `
+          <div class="owner-row">
+            <label style="font-size:12px;font-weight:800;">Brand Name</label>
+            <input id="owBrand" class="field" />
+          </div>
+          <div class="owner-row">
+            <label style="font-size:12px;font-weight:800;">WhatsApp Number (10-digit Indian mobile — auto adds 91)</label>
+            <input id="owWa" type="tel" class="field" placeholder="e.g. 9876543210" />
+            <span id="owWaHint" style="font-size:11.5px;font-weight:700;color:${waFmt ? "var(--forest)" : "var(--terracotta)"};">
+              ${waFmt ? `Active WhatsApp link: https://wa.me/${waFmt}` : "Empty — add your 10-digit mobile number."}
+            </span>
+          </div>
+          <div class="owner-row">
+            <label style="font-size:12px;font-weight:800;">Live Farm Ticker Text (Top Green Bar)</label>
+            <input id="owTicker" class="field" placeholder="Subah ke 38 Fresh Desi Eggs & 12 Live Murga ready" />
+          </div>
+          <div class="input-grid">
+            <div class="owner-row">
+              <label style="font-size:12px;font-weight:800;">Location / Village</label>
+              <input id="owLoc" class="field" placeholder="Your Village / Town" />
+            </div>
+            <div class="owner-row">
+              <label style="font-size:12px;font-weight:800;">Timings</label>
+              <input id="owHrs" class="field" placeholder="6:00 AM – 7:00 PM" />
+            </div>
+          </div>
+          <div class="owner-row">
+            <label style="font-size:12px;font-weight:800;">Default Language</label>
+            <select id="owLang" class="field">
+              <option value="hinglish">Hinglish</option>
+              <option value="en">English</option>
+              <option value="or">ଓଡ଼ିଆ (Odia)</option>
+            </select>
+          </div>
+        `;
+        document.getElementById("owBrand").value = CONFIG.brandName;
+        document.getElementById("owWa").value = CONFIG.whatsapp;
+        document.getElementById("owTicker").value = CONFIG.liveTicker || "";
+        document.getElementById("owLoc").value = CONFIG.location;
+        document.getElementById("owHrs").value = CONFIG.hours;
+        document.getElementById("owLang").value = CONFIG.defaultLang;
+
+        document.getElementById("owBrand").addEventListener("input", e => { CONFIG.brandName = e.target.value; renderAll(); });
+        document.getElementById("owWa").addEventListener("input", e => {
+          CONFIG.whatsapp = e.target.value;
+          const f = formatWaNumber(CONFIG.whatsapp);
+          const hint = document.getElementById("owWaHint");
+          hint.style.color = f ? "var(--forest)" : "var(--terracotta)";
+          hint.textContent = f ? `Active WhatsApp link: https://wa.me/${f}` : "Enter a valid 10-digit Indian mobile number.";
+        });
+        document.getElementById("owTicker").addEventListener("input", e => { CONFIG.liveTicker = e.target.value; renderAll(); });
+        document.getElementById("owLoc").addEventListener("input", e => { CONFIG.location = e.target.value; renderAll(); });
+        document.getElementById("owHrs").addEventListener("input", e => { CONFIG.hours = e.target.value; renderAll(); });
+        document.getElementById("owLang").addEventListener("change", e => { CONFIG.defaultLang = e.target.value; lang = e.target.value; renderAll(); });
+      } else if (ownerTab === "rates") {
+        CONFIG.products.forEach((p, idx) => {
+          const row = document.createElement("div"); row.className = "owner-row";
+          const top = document.createElement("div"); top.style.display = "flex"; top.style.gap = "8px"; top.style.alignItems = "center";
+          const nInp = document.createElement("input"); nInp.className = "field"; nInp.style.minHeight = "38px"; nInp.value = p.name;
+          nInp.addEventListener("input", e => { CONFIG.products[idx].name = e.target.value; renderAll(); });
+          top.appendChild(nInp);
+          if (CONFIG.products.length > 1) {
+            const del = document.createElement("button"); del.type = "button"; del.className = "btn-sm-outline"; del.style.color = "#B91C1C"; del.textContent = "Delete";
+            del.addEventListener("click", () => {
+              CONFIG.products.splice(idx, 1);
+              if (selProdId === p.id) selProdId = CONFIG.products[0].id;
+              renderAll(); renderOwnerBody();
+            });
+            top.appendChild(del);
+          }
+
+          const ctrl = document.createElement("div"); ctrl.style.display = "flex"; ctrl.style.flexWrap = "wrap"; ctrl.style.gap = "8px";
+          const pInp = document.createElement("input"); pInp.type = "number"; pInp.className = "field"; pInp.style.maxWidth = "110px"; pInp.style.minHeight = "38px"; pInp.value = p.price;
+          pInp.addEventListener("input", e => { CONFIG.products[idx].price = Number(e.target.value) || 0; renderAll(); });
+
+          const uSel = document.createElement("select"); uSel.className = "field"; uSel.style.maxWidth = "110px"; uSel.style.minHeight = "38px";
+          ["kg", "egg", "chick", "bulk"].forEach(u => {
+            const o = document.createElement("option"); o.value = u; o.textContent = u;
+            if (p.unit === u) o.selected = true; uSel.appendChild(o);
+          });
+          uSel.addEventListener("change", e => { CONFIG.products[idx].unit = e.target.value; renderAll(); });
+
+          const sSel = document.createElement("select"); sSel.className = "field"; sSel.style.maxWidth = "135px"; sSel.style.minHeight = "38px";
+          ["available", "limited", "out_of_stock"].forEach(s => {
+            const o = document.createElement("option"); o.value = s; o.textContent = I18N.en.status[s];
+            if (p.status === s) o.selected = true; sSel.appendChild(o);
+          });
+          sSel.addEventListener("change", e => { CONFIG.products[idx].status = e.target.value; renderAll(); });
+
+          ctrl.append(pInp, uSel, sSel);
+          row.append(top, ctrl); body.appendChild(row);
+        });
+
+        const addBtn = document.createElement("button"); addBtn.type = "button"; addBtn.className = "btn-sm-dark"; addBtn.style.alignSelf = "flex-start";
+        addBtn.textContent = "+ Add Live Item";
+        addBtn.addEventListener("click", () => {
+          CONFIG.products.push({
+            id: "item_" + Date.now(), name: "New Live Desi Bird", sub: "Free-Range",
+            desc: "Healthy live bird raised naturally.", price: 450, unit: "kg",
+            status: "available", imgKey: "murga", customImg: ""
+          });
+          renderAll(); renderOwnerBody();
+        });
+        body.appendChild(addBtn);
+      } else if (ownerTab === "photos") {
+        const addSlot = (label, currentSrc, onUpload, onReset) => {
+          const row = document.createElement("div"); row.className = "owner-row";
+          row.style.flexDirection = "row"; row.style.alignItems = "center"; row.style.flexWrap = "wrap";
+          const im = document.createElement("img"); im.src = currentSrc; im.className = "thumb-preview"; im.alt = label;
+          const info = document.createElement("div"); info.style.flex = "1"; info.style.minWidth = "120px"; info.style.fontWeight = "800"; info.style.fontSize = "13px"; info.textContent = label;
+          const ul = document.createElement("label"); ul.className = "btn-sm-dark"; ul.textContent = "📷 Upload";
+          const fi = document.createElement("input"); fi.type = "file"; fi.accept = "image/*"; fi.style.display = "none";
+          fi.addEventListener("change", e => downscalePhoto(e.target.files[0], url => { onUpload(url); renderAll(); renderOwnerBody(); showToast("Photo updated!"); }));
+          ul.appendChild(fi);
+          const rs = document.createElement("button"); rs.type = "button"; rs.className = "btn-sm-outline"; rs.textContent = "Reset Default";
+          rs.addEventListener("click", () => { onReset(); renderAll(); renderOwnerBody(); });
+          row.append(im, info, ul, rs); body.appendChild(row);
+        };
+        addSlot("Hero Farmyard", getHeroImg(), u => { CONFIG.heroCustomImg = u; }, () => { CONFIG.heroCustomImg = ""; location.reload(); });
+        CONFIG.products.forEach((p, idx) => addSlot(p.name, getProdImg(p), u => { CONFIG.products[idx].customImg = u; }, () => { CONFIG.products[idx].customImg = ""; }));
+        ["g1", "g2", "g3", "g4", "g5", "g6"].forEach((k, i) => addSlot(`Gallery: ${I18N.en.galCaps[i]}`, getGalImg(k, SVG_ART.flock), u => { CONFIG.galleryCustomImgs[k] = u; }, () => { delete CONFIG.galleryCustomImgs[k]; }));
+      } else {
+        const bio = `🐓 ${CONFIG.brandName} — Free-Range Live Desi Poultry Farm\nLive Desi Murga, Murgi, Kadaknath, Fresh Brown Eggs & Healthy Chicks.\n🕒 ${CONFIG.hours}${CONFIG.location ? `\n📍 ${CONFIG.location}` : ""}\nSuggested domain to check: kukrukuk.in`;
+        body.innerHTML = `
+          <div class="owner-row">
+            <label style="font-size:12.5px;font-weight:900;color:var(--forest);">WhatsApp Bio Helper (${CONFIG.brandName})</label>
+            <div class="msg-preview-box" id="owBioBox"></div>
+            <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+              <button type="button" class="btn-sm-dark" id="owCopyBio">Copy Bio</button>
+              <button type="button" class="btn-sm-outline" id="owShareWhatsApp">📲 Forward Shop on WhatsApp</button>
+            </div>
+          </div>
+          <div class="owner-row">
+            <div style="font-size:12.5px;font-weight:900;">Free Hosting Steps</div>
+            <ul style="padding-left:18px;font-size:12.5px;color:var(--espresso-mid);display:flex;flex-direction:column;gap:5px;">
+              <li><strong>Download Ready index.html</strong> using the green button below.</li>
+              <li>Upload to <strong>tiiny.host</strong> or <strong>GitHub Pages</strong> for a free live link.</li>
+            </ul>
+          </div>
+          <button type="button" class="btn-sm-outline" id="owResetAll" style="color:#B91C1C;border-color:#FCA5A5;align-self:flex-start;">↺ Reset to Defaults</button>
+        `;
+        document.getElementById("owBioBox").textContent = bio;
+        document.getElementById("owCopyBio").addEventListener("click", () => copyTextSafe(bio));
+        document.getElementById("owShareWhatsApp").addEventListener("click", shareShopOnWhatsApp);
+        document.getElementById("owResetAll").addEventListener("click", () => {
+          CONFIG = cloneObj(DEFAULT_CFG);
+          try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+          lang = CONFIG.defaultLang; selProdId = CONFIG.products[0].id;
+          renderAll(); renderOwnerBody(); showToast("Reset to defaults!");
+        });
+      }
+    }
+
+    function shareShopOnWhatsApp() {
+      const L = I18N[lang];
+      const pageUrl = (window.location.href && window.location.href.startsWith("http")) ? `\n${window.location.href}` : "";
+      const txt = `${L.shareMsg(CONFIG.brandName)}${pageUrl}`;
+      window.open(`https://wa.me/?text=${encodeURIComponent(txt)}`, "_blank", "noopener,noreferrer");
+    }
+
+    function exportReadyHtml() {
+      const clone = document.documentElement.cloneNode(true);
+      clone.querySelectorAll(".modal-backdrop").forEach(m => m.classList.remove("open"));
+      clone.querySelector("#toast")?.classList.remove("show");
+      clone.querySelector("#birdSpeechBubble")?.classList.remove("show");
+
+      const cfgTag = clone.querySelector("#kk-config");
+      if (cfgTag) {
+        cfgTag.textContent = "\n  " + JSON.stringify(CONFIG, null, 2).replace(/<\//g, "<\\/") + "\n  ";
+      }
+      const html = "<!DOCTYPE html>\n" + clone.outerHTML;
+      const blob = new Blob([html], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a"); a.href = url; a.download = "index.html";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("Ready index.html downloaded!");
+    }
+
+    /* =====================================================================
+       9. INITIALIZE & BIND EVENTS
+    ====================================================================== */
+    document.addEventListener("DOMContentLoaded", () => {
+      renderAll();
+      resizeGameCanvas();
+      updateGameHud();
+      window.addEventListener("resize", resizeGameCanvas);
+
+      document.querySelectorAll(".lang-btn").forEach(b => b.addEventListener("click", () => { lang = b.dataset.lang; renderAll(); }));
+
+      function toggleFarmSound() {
+        soundEnabled = !soundEnabled;
+        const icon = soundEnabled ? "🔊 " : "🔇 ";
+        const L = I18N[lang];
+        const lbl = soundEnabled ? L.soundOn : L.soundOff;
+        document.getElementById("btnSoundToggle").innerHTML = `${icon}<span id="soundToggleLabel">${lbl}</span>`;
+        document.getElementById("btnGameSoundToggle").innerHTML = `${icon}<span id="gameSoundLbl">${lbl}</span>`;
+        if (soundEnabled) playFarmSound("murga");
+      }
+      document.getElementById("btnSoundToggle").addEventListener("click", toggleFarmSound);
+      document.getElementById("btnGameSoundToggle").addEventListener("click", toggleFarmSound);
+
+      // Game Station Controls
+      document.getElementById("btnGameStart").addEventListener("click", startEggGame);
+      document.getElementById("btnGameCrow").addEventListener("click", () => {
+        playFarmSound("murga");
+        showToast("Kukru-ku! 🐓");
+      });
+      document.getElementById("btnClaimRewardWa").addEventListener("click", () => {
+        const noteEl = document.getElementById("custNote");
+        if (noteEl && !noteEl.value.includes("KUKRU10")) {
+          noteEl.value = `Game Bonus Code: KUKRU10 (Score: ${gameState.score})${noteEl.value ? " | " + noteEl.value : ""}`;
+        }
+        renderCalculator();
+        document.getElementById("order").scrollIntoView({ behavior: "smooth" });
+        showToast("Bonus KUKRU10 added to Order Note!");
+      });
+
+      const leftBtn = document.getElementById("btnGameLeft");
+      const rightBtn = document.getElementById("btnGameRight");
+      const setMove = d => { gameState.moveDir = d; };
+      ["mousedown", "touchstart"].forEach(ev => {
+        leftBtn.addEventListener(ev, e => { e.preventDefault(); setMove(-1); }, { passive: false });
+        rightBtn.addEventListener(ev, e => { e.preventDefault(); setMove(1); }, { passive: false });
+      });
+      ["mouseup", "mouseleave", "touchend", "touchcancel"].forEach(ev => {
+        leftBtn.addEventListener(ev, () => setMove(0));
+        rightBtn.addEventListener(ev, () => setMove(0));
+      });
+
+      const gameWrap = document.getElementById("gameCanvasWrap");
+      function moveBasketToClientX(clientX) {
+        const rect = gameWrap.getBoundingClientRect();
+        if (!rect.width) return;
+        gameState.basketX = Math.max(0.08, Math.min(0.92, (clientX - rect.left) / rect.width));
+      }
+      gameWrap.addEventListener("touchmove", e => {
+        if (gameState.running && e.touches[0]) { e.preventDefault(); moveBasketToClientX(e.touches[0].clientX); }
+      }, { passive: false });
+      gameWrap.addEventListener("mousemove", e => {
+        if (gameState.running && e.buttons === 1) moveBasketToClientX(e.clientX);
+      });
+      gameWrap.addEventListener("pointerdown", e => {
+        if (gameState.running) moveBasketToClientX(e.clientX);
+      });
+
+      ["hdrWaBtn", "heroWaBtn", "ftrWaBtn", "fabWaBtn", "mobWaBtn", "btnSendCalcWa"].forEach(id => {
+        document.getElementById(id).addEventListener("click", triggerWhatsApp);
+      });
+      document.getElementById("btnShareShopWa").addEventListener("click", shareShopOnWhatsApp);
+      document.getElementById("btnCopyCalcMsg").addEventListener("click", () => copyTextSafe(buildOrderData().msg));
+      document.getElementById("custName").addEventListener("input", renderCalculator);
+      document.getElementById("custNote").addEventListener("input", renderCalculator);
+
+      document.getElementById("btnStepDec").addEventListener("click", () => {
+        const u = getProduct(selProdId).unit;
+        const step = u === "kg" ? 0.5 : (u === "egg" ? 2 : 5);
+        const min = (QTY_PRESETS[u] || [1])[0];
+        selQty = Math.max(min, Number((selQty - step).toFixed(1)));
+        renderCalculator();
+      });
+      document.getElementById("btnStepInc").addEventListener("click", () => {
+        const u = getProduct(selProdId).unit;
+        const step = u === "kg" ? 0.5 : (u === "egg" ? 2 : 5);
+        selQty = Number((selQty + step).toFixed(1));
+        renderCalculator();
+      });
+
+      // Lightbox
+      document.getElementById("btnCloseLb").addEventListener("click", () => document.getElementById("lightboxModal").classList.remove("open"));
+      document.getElementById("btnLbPrev").addEventListener("click", () => openLightbox(lbIdx - 1));
+      document.getElementById("btnLbNext").addEventListener("click", () => openLightbox(lbIdx + 1));
+      document.getElementById("lightboxModal").addEventListener("click", e => { if (e.target.id === "lightboxModal") e.target.classList.remove("open"); });
+
+      // Fallback WhatsApp Modal
+      document.getElementById("btnCloseNoNum").addEventListener("click", () => document.getElementById("noNumModal").classList.remove("open"));
+      document.getElementById("btnCopyNoNum").addEventListener("click", () => copyTextSafe(document.getElementById("noNumMsgBox").textContent));
+      document.getElementById("btnOpenOwnerFromHelper").addEventListener("click", () => {
+        document.getElementById("noNumModal").classList.remove("open");
+        ownerTab = "shop"; renderOwnerBody();
+        document.getElementById("ownerModal").classList.add("open");
+      });
+
+      // Owner Studio
+      document.getElementById("btnOpenOwner").addEventListener("click", () => { ownerTab = "shop"; renderOwnerBody(); document.getElementById("ownerModal").classList.add("open"); });
+      document.getElementById("btnCloseOwner").addEventListener("click", () => document.getElementById("ownerModal").classList.remove("open"));
+      document.getElementById("ownerModal").addEventListener("click", e => { if (e.target.id === "ownerModal") e.target.classList.remove("open"); });
+      document.querySelectorAll(".owner-tab-btn").forEach(b => b.addEventListener("click", () => { ownerTab = b.dataset.otab; renderOwnerBody(); }));
+      document.getElementById("btnOwnerSave").addEventListener("click", () => {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(CONFIG)); showToast("Preview saved!"); }
+        catch (e) { showToast("Storage full — use Download."); }
+      });
+      document.getElementById("btnOwnerDownload").addEventListener("click", exportReadyHtml);
+
+      document.addEventListener("keydown", e => {
+        if (e.key === "ArrowLeft") gameState.moveDir = -1;
+        if (e.key === "ArrowRight") gameState.moveDir = 1;
+        if (e.key === "Escape") document.querySelectorAll(".modal-backdrop").forEach(m => m.classList.remove("open"));
+      });
+      document.addEventListener("keyup", e => {
+        if (e.key === "ArrowLeft" || e.key === "ArrowRight") gameState.moveDir = 0;
+      });
+    });
+  </script>
+</body>
+</html>
